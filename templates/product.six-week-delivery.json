@@ -1,0 +1,310 @@
+{
+  "sections": {
+    "breadcrumbs_8mVaYj": {
+      "type": "breadcrumbs",
+      "name": "Breadcrumbs",
+      "settings": {
+        "enable_hero_transparency": false
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "series_info_gWAte6": {
+          "type": "series_info",
+          "settings": {}
+        },
+        "title": {
+          "type": "title",
+          "settings": {
+            "show_sku": true,
+            "show_rrp": true
+          }
+        },
+        "pricing_reviews_3iidjb": {
+          "type": "pricing_reviews",
+          "settings": {
+            "show_reviews": true
+          }
+        },
+        "promo_tags_X6PMUM": {
+          "type": "promo_tags",
+          "settings": {}
+        },
+        "text_content_qxQjAF": {
+          "type": "text_content",
+          "settings": {
+            "content": "<p>{{ product.metafields.attributes.short_description_plain | metafield_tag }}</p>"
+          }
+        },
+        "tiered_cart_discount_PAgxtz": {
+          "type": "tiered_cart_discount",
+          "disabled": true,
+          "settings": {
+            "promo_title": "May Sale- 12% Off",
+            "promo_terms": "<ul><li>Use Code \"MAY12\" to ger 12% off orders over £300</li></ul>",
+            "success_message": "",
+            "promo_cta": "Browse sale",
+            "promo_url": "shopify://collections/may-sale",
+            "promo_inclusions": "maysale12",
+            "prompt_message_1": "",
+            "prompt_message_2": ""
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "variant_selector_style": "selects"
+          }
+        },
+        "quote_bulk_order_box_Q8Uqnj": {
+          "type": "quote_bulk_order_box",
+          "settings": {
+            "bulk_heading": "Bulk Ordering",
+            "bulk_description": "<p>Request bulk pricing for larger orders. Our team will provide tailored quotes based on volume and requirements.</p>",
+            "bulk_cta": "Get a quote",
+            "bulk_hs": "",
+            "quote_heading": "Request a Quote",
+            "quote_description": "<p>Request a quote for tailored pricing, bulk orders, or custom configurations. Our team will work with you to deliver the right solution for your space.</p>",
+            "quote_cta": "Get a quote",
+            "quote_hs": ""
+          }
+        },
+        "custom_finance_box_Rby47m": {
+          "type": "custom_finance_box",
+          "settings": {
+            "klarna_link": ""
+          }
+        },
+        "8121d7ea-22ed-4eed-89f4-781a9df324d3": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "FAQs",
+            "content": "<p><strong>Do you offer delivery?</strong></p><p><br/>We offer delivery on all the equipment across our website. We have a range of delivery options, please see our shipping page for more information or click the shipping tab below for an overview.</p><p><strong>When will my order ship?</strong></p><p>In-stock items ship within 24 hours. Please see our shipping page for more information.</p><p><strong>Do you ship overseas?</strong></p><p><br/>We currently ship within the United States. For international inquiries, please contact our sales team at <a href=\"mailto:commercialsales@echelonfit.com\" target=\"_blank\">commercialsales@echelonfit.com</a> or by calling 855-4-GETFIT (855-443-8348).<strong>Do you offer installation?</strong><br/>We offer installation packages for all types of gyms — from home gyms, to personal training studios, to commercial gyms, to elite performance centres. You can add this at checkout or contact our sales team at <a href=\"mailto:commercialsales@echelonfit.com\" target=\"_blank\">commercialsales@echelonfit.com</a>.</p><p><strong>Do you offer warranty on items?</strong><br/>We offer warranty, extended warranty, and product aftercare including servicing. Please contact our sales team at <a href=\"mailto:commercialsales@echelonfit.com\" target=\"_blank\">commercialsales@echelonfit.com</a>.</p><p><strong>Do you offer finance and leasing options?</strong></p><p><br/>We offer a range of flexible financing and leasing options. Financing is available at checkout and is subject to credit approval and eligibility. For commercial gyms we support leasing with terms from 12–60 months. Please view our <a href=\"https://myascentium.com/ApplyNow/CommCredit?v=4fe84ebd-efc3-4537-a33d-ad5f9ccd9103&s=e58dee91-5193-44b5-859a-e82531e3d92f&asc_medium=ac-landing-page&asc_term=black&asc_campaign=App_Viewed\" target=\"_blank\">Finance page</a> for full details, or contact our sales team at <a href=\"mailto:commercialsales@echelonfit.com\" target=\"_blank\">commercialsales@echelonfit.com</a> or call 855-4-GETFIT (855-443-8348).<br/><br/></p>"
+          }
+        },
+        "1e9038f2-561f-4505-81c3-3869bd0cb089": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "FINANCE & LEASING",
+            "content": "<p><strong><a href=\"https://myascentium.com/ApplyNow/CommCredit?v=4fe84ebd-efc3-4537-a33d-ad5f9ccd9103&s=e58dee91-5193-44b5-859a-e82531e3d92f&asc_medium=ac-landing-page&asc_term=black&asc_campaign=App_Viewed\" target=\"_blank\">Apply for financing here</a></strong></p><p>We offer flexible financing options for home gym owners and a variety of leasing options for commercial gyms.<br/><br/>We offer financing through our trusted lending partners. Options are available at checkout and are subject to credit approval and eligibility.<br/><br/>For commercial gym financing, our sales team can help guide you.<br/><br/>Please call 855-4-GETFIT (855-443-8348) or email our sales team at commercialsales@echelonfit.com so we can forge a solution for you.<br/><br/>You can also view our <a href=\"https://myascentium.com/ApplyNow/CommCredit?v=4fe84ebd-efc3-4537-a33d-ad5f9ccd9103&s=e58dee91-5193-44b5-859a-e82531e3d92f&asc_medium=ac-landing-page&asc_term=black&asc_campaign=App_Viewed\" target=\"_blank\">Finance page</a> for more information.<br/></p>"
+          }
+        },
+        "68f9ae2a-1b08-4672-938b-717db6f8b65d": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "SHIPPING & RETURNS",
+            "content": "<p><strong>Shipping</strong></p><p>In-stock items ship within 24 hours. Delivery times vary by destination. Shipping rates vary by product and are calculated and displayed at checkout before you complete your purchase.Orders under 150 lbs are shipped via FedEx Ground and typically arrive within 5–7 business days. Orders over 150 lbs (large strength equipment) are shipped via FedEx Freight to a third-party location in your area. A FedEx representative will contact you to schedule delivery. Total delivery time is usually 10–14 business days.Premium in-home delivery and setup is available for an additional fee, where available. This service includes delivery to the room of your choice, full unpacking, light assembly, and disposal of all packaging materials.We ship to the continental United States only. We do not ship to Alaska, Hawaii, or P.O. Boxes.Please see our Shipping page for full information.</p><p><strong>Returns</strong>We offer a 30-day return window from the date of delivery. Returns requested within 30 days will not incur any fees provided the product is returned in brand new, re-sellable condition in its original packaging with all tags and accessories included.To initiate a return, contact our support team at <a href=\"mailto:commercialsales@echelonfit.com\" target=\"_blank\">commercialsales@echelonfit.com</a> or call 855-4-GETFIT (855-443-8348) to receive a Return Authorization number. No returns will be accepted without prior authorization.Please see our Returns & Refund Policy page for full information.<br/><br/></p>"
+          }
+        },
+        "collapsible_tab_wtRq6P": {
+          "type": "collapsible_tab",
+          "disabled": true,
+          "settings": {
+            "heading": "Black Friday Price Lock",
+            "content": "<p>Our Black Friday Price Lock means no sales gimmicks, no further discounts<br/>— just confidence that you're getting the best deal this Black Friday sale.</p>"
+          }
+        },
+        "pdp_video": {
+          "type": "product_video",
+          "settings": {
+            "heading": "See it in action",
+            "caption": ""
+          }
+        },
+        "six_week_badge": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'primal-variant-stock', product: product, section: section, show_dispatch_promise: false %}"
+          }
+        },
+        "complete_your_setup": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "{% render 'complete-your-setup', product: product %}"
+          }
+        }
+      },
+      "block_order": [
+        "series_info_gWAte6",
+        "title",
+        "pricing_reviews_3iidjb",
+        "six_week_badge",
+        "promo_tags_X6PMUM",
+        "text_content_qxQjAF",
+        "tiered_cart_discount_PAgxtz",
+        "custom_finance_box_Rby47m",
+        "buy_buttons",
+        "complete_your_setup",
+        "quote_bulk_order_box_Q8Uqnj",
+        "8121d7ea-22ed-4eed-89f4-781a9df324d3",
+        "1e9038f2-561f-4505-81c3-3869bd0cb089",
+        "68f9ae2a-1b08-4672-938b-717db6f8b65d",
+        "collapsible_tab_wtRq6P",
+        "pdp_video"
+      ],
+      "settings": {
+        "gallery_position": "left"
+      }
+    },
+    "product_tech_details_j6wKMK": {
+      "type": "product-tech-details",
+      "blocks": {
+        "technical_specifications_C8MLCi": {
+          "type": "technical_specifications",
+          "settings": {
+            "heading": "Technical Specification"
+          }
+        },
+        "suitability_CCGeya": {
+          "type": "suitability",
+          "settings": {
+            "heading": "Suitability",
+            "style_heading": "Training Style",
+            "space_heading": "Training Space"
+          }
+        },
+        "description_BbnFQH": {
+          "type": "description",
+          "settings": {
+            "heading": "Description",
+            "text": "{{ product.description }}",
+            "desktop_word_limit": 200,
+            "mobile_word_limit": 30
+          }
+        }
+      },
+      "block_order": [
+        "technical_specifications_C8MLCi",
+        "suitability_CCGeya",
+        "description_BbnFQH"
+      ],
+      "name": "Product Tech Details",
+      "settings": {
+        "heading": "Product Details",
+        "overline": "More Information",
+        "top_padding": "global-sect-pad-top-md",
+        "bottom_padding": "global-sect-pad-bottom-md",
+        "top_padding_mobile": "global-sect-pad-top-md-mobile",
+        "bottom_padding_mobile": "global-sect-pad-bottom-md-mobile"
+      }
+    },
+    "media_banner_tBpC6Q": {
+      "type": "media-banner",
+      "name": "Media Banner",
+      "settings": {
+        "section_layout": "full_width",
+        "section_height": "full",
+        "image": "{{ product.metafields.custom.technical_specification_cover_image.value }}",
+        "heading": "See it in action",
+        "overline": "How it works",
+        "body": "",
+        "use_popup_form": false,
+        "button_label": "",
+        "button_link": "",
+        "popup_form_snippet": "",
+        "popup_form_heading": "",
+        "popup_target_id": "",
+        "button_layout": "inline",
+        "overlay_opacity": 50,
+        "yt_thumbnail_fallback": false,
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "top_padding": "global-sect-pad-top-md",
+        "bottom_padding": "global-sect-pad-bottom-md",
+        "top_padding_mobile": "global-sect-pad-top-md-mobile",
+        "bottom_padding_mobile": "global-sect-pad-bottom-md-mobile"
+      }
+    },
+    "reviews_io_card_carousel_rFVQmC": {
+      "type": "reviews-io-card-carousel",
+      "name": "Reviews.io Card Carousel",
+      "settings": {
+        "heading": "From Our Customers",
+        "overline": "Our reviews",
+        "show_overall_score": true,
+        "review_type": "product",
+        "tags": "",
+        "top_padding": "global-sect-pad-top-md",
+        "bottom_padding": "global-sect-pad-bottom-md",
+        "top_padding_mobile": "global-sect-pad-top-md-mobile",
+        "bottom_padding_mobile": "global-sect-pad-bottom-md-mobile"
+      }
+    },
+    "5ae32538-58a2-40ba-a7a5-092e6ef6123b": {
+      "type": "product-recommendations",
+      "settings": {
+        "overline": "Our Products",
+        "heading": "get kitted out",
+        "show_secondary_image": false,
+        "recommendation_source": "metafields",
+        "top_padding": "global-sect-pad-top-md",
+        "bottom_padding": "global-sect-pad-bottom-md",
+        "top_padding_mobile": "global-sect-pad-top-md-mobile",
+        "bottom_padding_mobile": "global-sect-pad-bottom-md-mobile"
+      }
+    },
+    "featured_series_yXEGKr": {
+      "type": "featured-series",
+      "blocks": {
+        "collection_q7XEYL": {
+          "type": "collection",
+          "settings": {
+            "featured_item": "personal-series",
+            "image": "shopify://shop_images/Personal-Series-Image_802e4dfc-ad3b-4965-9d07-c809402a39fa.webp",
+            "overlay_opacity": 50,
+            "description": "<p>The Personal Series brings precision engineering to homes and studios, delivering compact, refined equipment with smooth mechanics and precise performance.</p>"
+          }
+        },
+        "collection_B8YfNb": {
+          "type": "collection",
+          "settings": {
+            "featured_item": "performance-series",
+            "image": "shopify://shop_images/Performance-Series-Image_5e72539a-d772-40df-bbc3-9045028d861f.webp",
+            "overlay_opacity": 50,
+            "description": "<p>The Performance Series is built for intensity, enduring high-traffic environments with reinforced, biomechanically refined equipment for uncompromised commercial strength.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "collection_q7XEYL",
+        "collection_B8YfNb"
+      ],
+      "name": "Featured Series",
+      "settings": {
+        "overline": "Our Series",
+        "heading": "Discover your series",
+        "body": "<p>Two series. One standard.</p><p>The Performance Series is built for high-traffic, high-output environments. The Personal Series brings commercial engineering into refined home and boutique spaces.</p><p>Different contexts. Same intent.</p><p>Choose the standard that fits your space.</p>",
+        "cta_link": "",
+        "cta_label": "",
+        "section_style": "horizontal",
+        "mobile_layout": "carousel",
+        "top_padding": "global-sect-pad-top-md",
+        "bottom_padding": "global-sect-pad-bottom-md",
+        "top_padding_mobile": "global-sect-pad-top-md-mobile",
+        "bottom_padding_mobile": "global-sect-pad-bottom-md-mobile"
+      }
+    },
+    "instafeed_app_z3Ph6z": {
+      "type": "instafeed-app",
+      "name": "Instafeed Custom (new)",
+      "settings": {
+        "title": "Primal in the wild",
+        "overline": "Follow us",
+        "top_padding": "global-sect-pad-top-md",
+        "bottom_padding": "global-sect-pad-bottom-md",
+        "top_padding_mobile": "global-sect-pad-top-md-mobile",
+        "bottom_padding_mobile": "global-sect-pad-bottom-md-mobile"
+      }
+    }
+  },
+  "order": [
+    "breadcrumbs_8mVaYj",
+    "main",
+    "product_tech_details_j6wKMK",
+    "media_banner_tBpC6Q",
+    "reviews_io_card_carousel_rFVQmC",
+    "5ae32538-58a2-40ba-a7a5-092e6ef6123b",
+    "featured_series_yXEGKr",
+    "instafeed_app_z3Ph6z"
+  ]
+}
