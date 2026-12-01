@@ -1,3 +1,5 @@
+> **Historical / superseded for the qualified PDF catalog scope:** The current record is [Full-PDF catalog purchase implementation](../2026-11-30-full-pdf-catalog/README.md), dated November 30, 2026. Status: **Purchase implementation live; four identity exceptions and content/fulfillment acceptance pending.** The 161 quote-product and 30 Draft-product holds below describe the earlier partial scope and are not current PDF-scope gates. No Draft-authorization gate remains for that implementation. Read the new record for final Admin coverage, variant-ID preservation exceptions, actual QA and pending public-audit, content and fulfillment acceptance. The original record below is preserved unchanged as dated history, not a current full-catalog result.
+
 # Primal quote-template conversion: November 30, 2026
 
 Status: In progress. The template implementation is deployed, but full catalog purchase availability is not complete.
