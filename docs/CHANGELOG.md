@@ -1,5 +1,11 @@
 # Changelog
 
+## December 7, 2026: physical-product classification and estimated-weight corrections
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Applied and independently verified three user-authorized AI-assisted shipping-weight estimates, labeled estimated/not measured before updating native weights. Corrected one physical kettlebell incorrectly excluded from shipping; retained its existing weight and all dimensions. Three installation services and three digital memberships remain non-shipping. Eight-product, 19-variant readback verified intended changes only within the queried shipping fields. Corrected morning baseline: 842 physical Primal variants, all with positive weights and numerical dimension triples, not 842 verified packed specifications or a fresh full-catalog scan. The earlier 841 count, three zero weights and no-live-changes statements below are historical morning status. No rates, routes, prices, inventory quantities, permissions, orders, shipments or emails changed. Packed accuracy and full-cart checkout acceptance remain open; tracker P98 stays In progress. See the [current sanitized checkpoint](workstreams/2026-12-07-shipping-dimensions/README.md). Detailed source models and before/after evidence stay private.
+
 ## December 7, 2026: Primal active shipping-dimensions audit
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
