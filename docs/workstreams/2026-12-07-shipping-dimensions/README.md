@@ -12,7 +12,9 @@ An independent eight-product readback covered 19 variants and verified all four 
 
 The corrected morning baseline contains **842 physical Primal variants across 519 products**, all with positive native weights and numerical dimension triples. The full baseline remains 853 active variants across 528 products, with eight Echelon-brand variants outside the Primal-brand scope and three Primal service variants excluded as nonphysical. The three digital memberships are already included in the eight Echelon exclusions, not an additional subtraction. These counts derive from the morning snapshot plus targeted correction readback, not a fresh whole-catalog scan. Numerical presence does not establish packed accuracy.
 
-No dimensions, routing modes, rates, prices, inventory quantities, permissions, orders, shipments or payments were changed in the afternoon correction. No email was sent. Private task evidence retains the before/after snapshots, mutation receipts, model calculations and corrected CSVs. Customer/cart details and supplier exports are not published here.
+No dimensions, routing modes, rates, prices, inventory quantities, permissions, orders, shipments or payments were changed in the afternoon correction. No email was sent during that correction phase. Private task evidence retains the before/after snapshots, mutation receipts, model calculations and corrected CSVs. Customer/cart details and supplier exports are not published here.
+
+**Follow-up sent at user request, December 7, 20:38 UTC:** Replied in the existing shipping thread to ShipDuo technical owners and the packaging/app-update owners, copying internal stakeholders. Included a correction CSV with estimates clearly identified as provisional. Requested complete-cart package/rate validation, confirmed packed measurements and carton scope, app-update status, and an owner/completion date for each remaining item. This communication does not establish provider resolution or checkout acceptance; P98 remains In progress. Email receipt and detailed contents are retained privately.
 
 ## Morning audit, historical context
 
