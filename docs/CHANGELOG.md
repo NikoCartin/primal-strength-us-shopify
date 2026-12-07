@@ -1,5 +1,11 @@
 # Changelog
 
+## December 7, 2026: Primal active shipping-dimensions audit
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Completed a nine-page active-catalog audit: 841 physical Primal variants after explicit Echelon/non-shipping exclusions, all with numerical dimensions and 838 with positive native weights. All 154 positive-inventory variants have both fields. Official ShipDuo guidance confirms blank routing modes are valid automatic-packing defaults, not mandatory missing data; no bulk overrides were applied. Stored packaging conflicts, zero-weight source gaps, complete quote coverage and checkout acceptance remain unresolved. Direct My Browser dashboard access and the visible two-account switch were confirmed, while embedded app-update access and profile-inspection limits remain documented. Added the [sanitized checkpoint](workstreams/2026-12-07-shipping-dimensions/README.md). Customer carts, quote logs, supplier details and private exports remain excluded. No production data, rates, permissions, shipments or emails changed.
+
 ## November 23, 2026 local / November 24 UTC: Premier technical status and acceptance handoff
 
 **Author:** Nicolas Cartin Reyes, Lead Dev

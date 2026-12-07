@@ -1,5 +1,7 @@
 # ShipDuo: Primal and Echelon store-switch requirement
 
+**Latest:** The [December 7 active shipping audit](../2026-12-07-shipping-dimensions/README.md) confirms direct dashboard access and a visible two-account switch. Dimensions are numerically populated, but packed-data conflicts, zero-weight records and complete-cart checkout acceptance remain open. Blank routing fields are valid automatic defaults. The checkpoint below retains its November 30 date and scope.
+
 **Checkpoint:** November 30, 2026. **Status:** Source-data reconciliation and provider handoff in progress. No production data or shipping configuration was changed by this review.
 
 Primal's ShipDuo account is already configured and working, as confirmed by Nico. The next requirement is to complete the equivalent Echelon Fit US setup and make both accounts accessible from a single ShipDuo dashboard with a store switch similar to Lucky Orange's multi-store navigation.
