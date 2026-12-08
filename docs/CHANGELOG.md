@@ -1,5 +1,11 @@
 # Changelog
 
+## December 8, 2026: scratch-card popup campaign unpublished
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Unpublished the live Alia parent campaign behind the Primal US TRY YOUR LUCK scratch-card popup, disabling all three current timing variants. Fresh dashboard navigation confirmed the persisted Not live, Alia is hidden and Unpublished state. This is not the temporary visitor-allowance suppression previously shown by Alia. The app remains installed, with billing, leads, rewards, discounts and unrelated store settings unchanged. No theme deployment or email was made. See the [scoped removal record](workstreams/2026-12-08-scratch-popup-removal/README.md) for verification, limits and rollback.
+
 ## December 7, 2026: physical-product classification and estimated-weight corrections
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
