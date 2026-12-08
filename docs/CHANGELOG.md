@@ -1,5 +1,11 @@
 # Changelog
 
+## December 8, 2026: post-Black Friday homepage direction requested
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Requested the replacement campaign and homepage hero creative from John Santo, Lou Lentine, Harrison Harward and Sydney Burke. The email asks for desktop/mobile artwork, approved copy and call-to-action destination. Offer continuation and the target launch date also need confirmation. Status is Waiting for campaign direction and approved creative. No storefront deployment, price change or discount change was made. See the [pending refresh record](workstreams/2026-12-08-post-black-friday-refresh/README.md).
+
 ## December 8, 2026: scratch-card popup campaign unpublished
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
