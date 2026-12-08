@@ -10,6 +10,16 @@ Removed the live Alia campaign responsible for the **TRY YOUR LUCK / Scratch bel
 
 The action was completed through the authenticated Primal Shopify Alia dashboard. The campaign immediately changed to **Unpublished at 7:48 a.m.** and Alia's global status changed to **Not live**, **Alia is hidden**, and **Publish a campaign to enable Alia**. A fresh full-page navigation and subsequent dashboard readback confirmed those states persisted.
 
+## Campaign configuration
+
+The affected parent campaign is **BAU**, ID **50080**, in the `primal-strength-us` store. Its preserved scratch-card variants are:
+
+- **457022:** 5-second timing variant.
+- **457023:** 1-second timing variant.
+- **457024:** 9-second timing variant.
+
+The publication control is on the parent campaign in the [Primal Alia campaign list](https://admin.shopify.com/store/primal-strength-us/apps/alia/primal-strength-us-myshopify-com/flows). Restoring one popup variant separately is not the rollback procedure.
+
 ## Scope preserved
 
 Alia remains installed. No subscription or billing change, lead or reward deletion, campaign winner selection, or theme deployment was performed. Existing discounts, products, prices, inventory, memberships, cart, checkout and financing configuration were not changed by this operation. This is a campaign-publication change, not a full regression test of those systems.
@@ -22,7 +32,7 @@ The persisted unpublished campaign state is the primary evidence that the popup 
 
 Independent post-change verification used a fresh public browser session. The homepage remained open for more than 15 seconds without a visible scratch-card popup or related teaser. The publicly linked Echelon Connect EX-Pro product page also showed no visible scratch-card popup in its loaded state. No signup, lead, cart, order or reward action was performed. These observations support the removal but do not replace the persisted admin-state proof because the prior quota condition could also suppress the popup. No separate mobile-device acceptance is claimed.
 
-Admin screenshots and operational evidence are retained privately, not published to this repository. The live task tracker records this scoped completion as **P332**; independent Sheets readback verified the saved row. Other-store popup-timing tasks were not marked complete.
+Admin screenshots and operational evidence are retained privately, not published to this repository. The live task tracker records this scoped completion as [P332](https://docs.google.com/spreadsheets/d/1G6y-j6zifFepKyy4PQ7irN9DoKcS_Nxto9_xKoEAyPU/edit#gid=493767023&range=A360:J360); independent Sheets readback verified the saved row. Other-store popup-timing tasks were not marked complete.
 
 ## Rollback
 
