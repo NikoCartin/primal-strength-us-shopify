@@ -1,0 +1,82 @@
+{
+  "sections/contact-form.liquid": {
+    "before_sha256": "376849a79e4df8d233a06510f98481fa8d2a7ba8d33d83b8d451cc0e424528a7",
+    "release_sha256": "30044564f5d3b7e5ea4842ba9228ed092a3e2843b6a8520592f25705b2d33765"
+  },
+  "sections/faq.liquid": {
+    "before_sha256": "ec98578a231a7f7d15f263f8436550752e1fe772687c2361618280b24abcf4d9",
+    "release_sha256": "fb903c788468c221eff53280743815ffe7e22714570fee8ee3513bc69e86e188"
+  },
+  "sections/featured-series.liquid": {
+    "before_sha256": "5b24f8afb50d6d192f1953453b30ae1ff270e806d0c2b55582f19f35cbd2f495",
+    "release_sha256": "b2397bfd0700c08d411346444cbfa5f10bc508555ba0bb9715f86bb87c030d6c"
+  },
+  "sections/hero-media-background.liquid": {
+    "before_sha256": "2eb04f4b7ab64ebd133d89072a0efdda546b8b69da80059f7d07f5e54ad03a14",
+    "release_sha256": "9046e957ffe74da54576d0c8f13db92d08550d0f466a3d9e2491a0806e19e190"
+  },
+  "sections/image-with-text-new.liquid": {
+    "before_sha256": "5656e0991e5785f430ae9c7984130b2da8231f1cc424e80047a626b085651d7a",
+    "release_sha256": "08fcb2b3217de73f56d086689647ac37188a67e38ceb00e95cc4547413037ad0"
+  },
+  "sections/main-page.liquid": {
+    "before_sha256": "ecf4da244e2601704b4f9781e1356bc4536a59ddbffe62f7faa4a9684f724815",
+    "release_sha256": "d7be242a55df325df8297998884ec15706b6919117594cbf1156d9f54957a0ee"
+  },
+  "sections/media-banner.liquid": {
+    "before_sha256": "7bc77cf360002cb1543879190d43696bc27c0c4eda0de8edca70cdb7f1e521ac",
+    "release_sha256": "7a69fc81ee64a72f5461daa8b5b8d9ca8f73395689a67c516c387870d46f8b76"
+  },
+  "sections/popup-form-gym-design.liquid": {
+    "before_sha256": "59e27be9dbf2b3543c8cfa94a2f1cd2fcd620138bc3b4e0ff2110f811c425e60",
+    "release_sha256": "59e27be9dbf2b3543c8cfa94a2f1cd2fcd620138bc3b4e0ff2110f811c425e60"
+  },
+  "sections/popup-form-leasing.liquid": {
+    "before_sha256": "ee1b42b91a02298e3eafd4a2dac0be063e2c9d02872355cb7c22756dd75f8690",
+    "release_sha256": "ee1b42b91a02298e3eafd4a2dac0be063e2c9d02872355cb7c22756dd75f8690"
+  },
+  "sections/popup-form-section.liquid": {
+    "before_sha256": "cb6fb47d372e2f34e12158f9d382202cf024e44d4fd75b471c3bf302832d8056",
+    "release_sha256": "e7fe1f9be9b13e2946af1a302e8a67b34b542e07c68c51c976b60f24a7e6bc54"
+  },
+  "snippets/component-button.liquid": {
+    "before_sha256": "d01182074dd28532df828785a77c9412207ab2aaecece37b50ffdd7ac2094b16",
+    "release_sha256": "5de02661ea5bf85b5e511bbe9e7f403e0f7ef446c6c1000fa309e161842762e0"
+  },
+  "snippets/gym-design-form.liquid": {
+    "before_sha256": "f47f765fb282a7769c085530652ef7ccab52808c179cc2186c4d18747040e347",
+    "release_sha256": "3d5ef65ceb489caa1c39f40c077f4cd5297fdad01b8960654c81f0ee5ec3c256"
+  },
+  "snippets/leasing-inquiry-form.liquid": {
+    "before_sha256": "d1007be4f1bd9f40f5cd3b6e49081d481d6471963920f0360d428d3ea21a9cae",
+    "release_sha256": "ec499076accc5f4a65bca9c60dc47315b4aa89ae8a6d48430d8acf9b7c4ca439"
+  },
+  "snippets/popup-form-sales.liquid": {
+    "before_sha256": "996bf19770d707bcdec65edffccda58ebbd1afc5eb96dd9972af7e5bc01c7573",
+    "release_sha256": "3c9c85beed4f20d8333e41a6ac12510f163dee17cc7f26b0e7e22b5e8fb9a334"
+  },
+  "snippets/popup-form.liquid": {
+    "before_sha256": "96b6d9761e759cc240abbf6964fb18da2bc8bd8fdd44176a8d91667a127e6632",
+    "release_sha256": "9fe438688a8d968146cc72343e67c11124b4c8bc3e3e7e54c188111d09328370"
+  },
+  "snippets/quote-bulk-order.liquid": {
+    "before_sha256": "03c9c81d55f767cb545da674c88db1fdf3d32ae403316157ef8c210e3568ebe8",
+    "release_sha256": "db67f956464e9f553b62222cc6f1ce1cdc92d3a59eb262de3f42ec17d4d0cd76"
+  },
+  "snippets/primal-product-inquiry-form.liquid": {
+    "before_sha256": null,
+    "release_sha256": "7b8ee5dca1cd6e46d06f8bc7d774fd31d88c0d5e1195a85a77a42445ff8fc460"
+  },
+  "snippets/primal-inquiry-form.liquid": {
+    "before_sha256": null,
+    "release_sha256": "49c4303a7073bff1cf2b24f3f2326a7b7aec3a4ae6990e4902f2c16b96e36a63"
+  },
+  "templates/page.contact-us.json": {
+    "before_sha256": "1e88919ec9f1466b252d3446ff1925a2a0f46511fc09d96b0cc4717320bb6a5a",
+    "release_sha256": "e299c8ca53a1da75076bef3331b649e62544e98323655b6cb3f10e6d492b58c7"
+  },
+  "templates/page.gym-planning.json": {
+    "before_sha256": "92313db2121cb0b341a1f7064c302176411e3981bb5777fe04291a3ba603a8d8",
+    "release_sha256": "92313db2121cb0b341a1f7064c302176411e3981bb5777fe04291a3ba603a8d8"
+  }
+}

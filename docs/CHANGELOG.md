@@ -1,5 +1,15 @@
 # Changelog
 
+## December 9, 2026: gym-planning restoration and inquiry-form repair
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Restored the existing gym-planning Formspree forms on live theme `142304510051` at 17:27 UTC, then released the wider inquiry repair at 17:46 UTC. The incident combined a blank legacy popup with stale generated template IDs. Stable consultation targets, current-template target resolution and validated blank-popup fallbacks address that failure mode. The exact introducing editor and time remain unconfirmed.
+
+Required Market Segment and other required fields now block incomplete submissions in gym, leasing and inline sales/support handlers. Repaired aftercare, FAQ, leasing and case-study inquiry routes; converted the two broken FIBO embeds and PDP bulk/request quote branches to purpose-appropriate Formspree forms. Existing sales, support, gym and PDP destinations are preserved. Native cart, checkout, memberships and financing integrations are unchanged.
+
+Independent readback matched all 20 allowlisted files. Development QA passed 28 page/viewport checks; post-deployment QA passed 12 desktop/mobile checks on the main live inquiry routes. Requests were mocked, with no real test leads or verified backend receipt. See the [repair record, scoped source patch, rollback manifest and regression evidence](workstreams/2026-12-09-inquiry-form-repair/README.md). A concise restoration update was sent to the original consultation thread on user authorization.
+
 ## December 8, 2026: post-Black Friday homepage direction requested
 
 **Author:** Nicolas Cartin Reyes, Lead Dev

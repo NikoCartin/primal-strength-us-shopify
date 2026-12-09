@@ -1,0 +1,1720 @@
+{
+  "theme": "190343086179",
+  "realSubmissions": 0,
+  "results": [
+    {
+      "path": "/",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/gym-planning",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Book a consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Book Consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Book Consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Enquire Today",
+            "target": "gym-planning-leasing-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Book a Consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "LeasingInquiryForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "sales-form--sales-form--template--28378024575075__popup_form_sales_6qVTqB",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "LeasingInquiryForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "sales-form--sales-form--template--28378024575075__popup_form_sales_6qVTqB",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/leasing",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Submit Commercial Finance Enquiry",
+            "target": "Hero-popup--slide_XtmeHT",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Enquire Today",
+            "target": "template--28378024902755__popup_form_leasing_q7AJFz",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Hero-popup--slide_XtmeHT",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "LeasingInquiryForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Hero-popup--slide_XtmeHT",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "LeasingInquiryForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/contact",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Contact Support",
+            "target": "FeaturedSeries-ti-popup--text_image_KCVhAC",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Contact Sales",
+            "target": "FeaturedSeries-ti-popup--text_image_QazRRV",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "ContactSupportForm",
+            "action": "https://formspree.io/f/mdenkadn",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "ContactSalesForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "ContactSupportForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "ContactSalesForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/aftercare-services",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Submit A Report",
+            "target": "template--28378023657571__image_with_text_new_Yj8jLi",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Contact Support",
+            "target": "FeaturedSeries-ti-popup--text_image_krAmGV",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Contact Sales",
+            "target": "FeaturedSeries-ti-popup--text_image_nQTDcB",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "",
+            "target": "template--28378023657571__popup_form_sales_3UDgip",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--template--28378023657571__image_with_text_new_Yj8jLi",
+            "action": "https://formspree.io/f/mdenkadn",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_krAmGV",
+            "action": "https://formspree.io/f/mdenkadn",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_nQTDcB",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "sales-form--sales-form--template--28378023657571__popup_form_sales_3UDgip",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--template--28378023657571__image_with_text_new_Yj8jLi",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_krAmGV",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_nQTDcB",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "sales-form--sales-form--template--28378023657571__popup_form_sales_3UDgip",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/faq",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "",
+            "target": "template--28378024280163__popup_form_sales_AcBbF7",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "sales-form--sales-form--template--28378024280163__popup_form_sales_AcBbF7",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "sales-form--sales-form--template--28378024280163__popup_form_sales_AcBbF7",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/built-to-last-new",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "",
+            "target": "template--28378023919715__popup_form_sales_F6bFxr",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "sales-form--sales-form--template--28378023919715__popup_form_sales_F6bFxr",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "sales-form--sales-form--template--28378023919715__popup_form_sales_F6bFxr",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/ask-our-experts",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Find out more",
+            "target": "TwoColGrid-popup--template--15968170639514__b4cb21ae-2452-4d90-a3e2-2cc99da161d6-1669743661d91b80f3-1",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Slider-popup--template--16018519261338__15b80fad-d1aa-446a-9fc9-f437d23f769a-167645680396c2fba9-0",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "gym-design-form--TwoColGrid-popup--template--15968170639514__b4cb21ae-2452-4d90-a3e2-2cc99da161d6-1669743661d91b80f3-1",
+            "action": "https://formspree.io/f/xjvleyzq",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Slider-popup--template--16018519261338__15b80fad-d1aa-446a-9fc9-f437d23f769a-167645680396c2fba9-0",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "gym-design-form--TwoColGrid-popup--template--15968170639514__b4cb21ae-2452-4d90-a3e2-2cc99da161d6-1669743661d91b80f3-1",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/why-primal",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Book a consultation",
+            "target": "Slider-popup--template--16033422114970__10c0bcf5-814c-469f-94c6-c583ba9b7ee0-16764577843df54e2e-0",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Slider-popup--template--16033422114970__10c0bcf5-814c-469f-94c6-c583ba9b7ee0-16764577843df54e2e-0",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Slider-popup--template--16033422114970__10c0bcf5-814c-469f-94c6-c583ba9b7ee0-16764577843df54e2e-0",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/fibo-lead-form",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "PrimalInquiry--template--28378024804451__main",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--template--28378024804451__main",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/fibo-trade-form",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "PrimalInquiry--template--28378024804451__main",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--template--28378024804451__main",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/blogs/featured-gyms/ross-edgleys-home-gym",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Book Your Consultation",
+            "target": "template--28378021167203__popup_form_gym_design_Hmwg4k",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/blogs/featured-gyms/stoltman-strength-centre-invergordon",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "BOOK YOUR CONSULTATION",
+            "target": "template--28378021298275__popup_form_gym_design_tJEjdy",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "DISCOVER PERFORMANCE SERIES",
+            "target": "Hero-popup--slide_tmm4Vt",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Hero-popup--slide_tmm4Vt",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Hero-popup--slide_tmm4Vt",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/products/echelon-connect-ex-5s-22",
+      "width": 1280,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "pdp-request-quote-form-template--28378026180707__main-quote_bulk_order_box_Q8Uqnj",
+            "action": "https://formspree.io/f/xrendkpy",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Quantity Required",
+              "Company / Gym Name",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "pdp-request-quote-form-template--28378026180707__main-quote_bulk_order_box_Q8Uqnj",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/gym-planning",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Book a consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Book Consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Book Consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Enquire Today",
+            "target": "gym-planning-leasing-popup",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Book a Consultation",
+            "target": "gym-design-popup",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "LeasingInquiryForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "sales-form--sales-form--template--28378024575075__popup_form_sales_6qVTqB",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "LeasingInquiryForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "sales-form--sales-form--template--28378024575075__popup_form_sales_6qVTqB",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/leasing",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Submit Commercial Finance Enquiry",
+            "target": "Hero-popup--slide_XtmeHT",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Enquire Today",
+            "target": "template--28378024902755__popup_form_leasing_q7AJFz",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Hero-popup--slide_XtmeHT",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "LeasingInquiryForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Hero-popup--slide_XtmeHT",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "LeasingInquiryForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/contact",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Contact Support",
+            "target": "FeaturedSeries-ti-popup--text_image_KCVhAC",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Contact Sales",
+            "target": "FeaturedSeries-ti-popup--text_image_QazRRV",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "ContactSupportForm",
+            "action": "https://formspree.io/f/mdenkadn",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "ContactSalesForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "ContactSupportForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "ContactSalesForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/aftercare-services",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Submit A Report",
+            "target": "template--28378023657571__image_with_text_new_Yj8jLi",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Contact Support",
+            "target": "FeaturedSeries-ti-popup--text_image_krAmGV",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "Contact Sales",
+            "target": "FeaturedSeries-ti-popup--text_image_nQTDcB",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "",
+            "target": "template--28378023657571__popup_form_sales_3UDgip",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--template--28378023657571__image_with_text_new_Yj8jLi",
+            "action": "https://formspree.io/f/mdenkadn",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_krAmGV",
+            "action": "https://formspree.io/f/mdenkadn",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_nQTDcB",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "sales-form--sales-form--template--28378023657571__popup_form_sales_3UDgip",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--template--28378023657571__image_with_text_new_Yj8jLi",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_krAmGV",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "PrimalInquiry--FeaturedSeries-ti-popup--text_image_nQTDcB",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "sales-form--sales-form--template--28378023657571__popup_form_sales_3UDgip",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/faq",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "",
+            "target": "template--28378024280163__popup_form_sales_AcBbF7",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "sales-form--sales-form--template--28378024280163__popup_form_sales_AcBbF7",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "sales-form--sales-form--template--28378024280163__popup_form_sales_AcBbF7",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/built-to-last-new",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "",
+            "target": "template--28378023919715__popup_form_sales_F6bFxr",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "sales-form--sales-form--template--28378023919715__popup_form_sales_F6bFxr",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "sales-form--sales-form--template--28378023919715__popup_form_sales_F6bFxr",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/ask-our-experts",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Find out more",
+            "target": "TwoColGrid-popup--template--15968170639514__b4cb21ae-2452-4d90-a3e2-2cc99da161d6-1669743661d91b80f3-1",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Slider-popup--template--16018519261338__15b80fad-d1aa-446a-9fc9-f437d23f769a-167645680396c2fba9-0",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "gym-design-form--TwoColGrid-popup--template--15968170639514__b4cb21ae-2452-4d90-a3e2-2cc99da161d6-1669743661d91b80f3-1",
+            "action": "https://formspree.io/f/xjvleyzq",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Company",
+              "Gym Type",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Slider-popup--template--16018519261338__15b80fad-d1aa-446a-9fc9-f437d23f769a-167645680396c2fba9-0",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "gym-design-form--TwoColGrid-popup--template--15968170639514__b4cb21ae-2452-4d90-a3e2-2cc99da161d6-1669743661d91b80f3-1",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/why-primal",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Book a consultation",
+            "target": "Slider-popup--template--16033422114970__10c0bcf5-814c-469f-94c6-c583ba9b7ee0-16764577843df54e2e-0",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Slider-popup--template--16033422114970__10c0bcf5-814c-469f-94c6-c583ba9b7ee0-16764577843df54e2e-0",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Slider-popup--template--16033422114970__10c0bcf5-814c-469f-94c6-c583ba9b7ee0-16764577843df54e2e-0",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/fibo-lead-form",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "PrimalInquiry--template--28378024804451__main",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--template--28378024804451__main",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/pages/fibo-trade-form",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "PrimalInquiry--template--28378024804451__main",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--template--28378024804451__main",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/blogs/featured-gyms/ross-edgleys-home-gym",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "Book Your Consultation",
+            "target": "template--28378021167203__popup_form_gym_design_Hmwg4k",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/blogs/featured-gyms/stoltman-strength-centre-invergordon",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [
+          {
+            "label": "BOOK YOUR CONSULTATION",
+            "target": "template--28378021298275__popup_form_gym_design_tJEjdy",
+            "opened": true,
+            "forms": 1
+          },
+          {
+            "label": "DISCOVER PERFORMANCE SERIES",
+            "target": "Hero-popup--slide_tmm4Vt",
+            "opened": true,
+            "forms": 1
+          }
+        ],
+        "forms": [
+          {
+            "id": "PrimalInquiry--Hero-popup--slide_tmm4Vt",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "name",
+              "email",
+              "phone",
+              "market_segment",
+              "message"
+            ]
+          },
+          {
+            "id": "GymDesignForm",
+            "action": "https://formspree.io/f/xdaqyvop",
+            "marketRequired": true,
+            "required": [
+              "first_name",
+              "last_name",
+              "email",
+              "phone",
+              "customer_type",
+              "gym_size",
+              "budget_range",
+              "project_timeline",
+              "market_segment",
+              "message"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "PrimalInquiry--Hero-popup--slide_tmm4Vt",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        },
+        {
+          "form": "GymDesignForm",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "path": "/products/echelon-connect-ex-5s-22",
+      "width": 390,
+      "theme": 190343086179,
+      "checks": {
+        "triggers": [],
+        "forms": [
+          {
+            "id": "pdp-request-quote-form-template--28378026180707__main-quote_bulk_order_box_Q8Uqnj",
+            "action": "https://formspree.io/f/xrendkpy",
+            "marketRequired": true,
+            "required": [
+              "Name",
+              "Email",
+              "Phone",
+              "Quantity Required",
+              "Company / Gym Name",
+              "market_segment"
+            ]
+          }
+        ]
+      },
+      "submissionTests": [
+        {
+          "form": "pdp-request-quote-form-template--28378026180707__main-quote_bulk_order_box_Q8Uqnj",
+          "emptyBlocked": true,
+          "missingSegmentBlocked": true,
+          "invalidEmailBlocked": true,
+          "formattedPhoneAccepted": true,
+          "httpRetry": true,
+          "networkRetry": true,
+          "mockedSuccess": true
+        }
+      ],
+      "passed": true
+    }
+  ]
+}

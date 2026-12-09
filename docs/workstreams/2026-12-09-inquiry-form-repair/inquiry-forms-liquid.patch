@@ -1,0 +1,880 @@
+--- a/sections/contact-form.liquid
++++ b/sections/contact-form.liquid
+@@ -140,7 +140,7 @@
+           placeholder="{{ 'templates.contact.form.phone' | t }}"
+           autocomplete="tel"
+           inputmode="tel"
+-          pattern="[0-9\-]*"
++          
+         >
+       </div>
+ 
+@@ -286,7 +286,7 @@
+           </div>
+         </div>
+         <div class="field">
+-          <input type="tel" id="ContactForm-phone" class="field__input" autocomplete="tel" name="contact[{{ 'templates.contact.form.phone' | t }}]" pattern="[0-9\-]*" value="{% if form.phone %}{{ form.phone }}{% elsif customer %}{{ customer.phone }}{% endif %}" placeholder="{{ 'templates.contact.form.phone' | t }}">
++          <input type="tel" id="ContactForm-phone" class="field__input" autocomplete="tel" name="contact[{{ 'templates.contact.form.phone' | t }}]"  value="{% if form.phone %}{{ form.phone }}{% elsif customer %}{{ customer.phone }}{% endif %}" placeholder="{{ 'templates.contact.form.phone' | t }}">
+           <label class="field__label" for="ContactForm-phone">{{ 'templates.contact.form.phone' | t }}</label>
+         </div>
+         <div class="field">
+--- a/sections/faq.liquid
++++ b/sections/faq.liquid
+@@ -1,3 +1,9 @@
++{%- assign faq_popup_id = section.settings.shared_popup_id -%}
++{%- if faq_popup_id contains 'template--' and faq_popup_id contains '__' -%}
++  {%- assign faq_popup_key = faq_popup_id | split: '__' | last -%}
++  {%- assign faq_namespace = section.id | split: '__' | first -%}
++  {%- assign faq_popup_id = faq_namespace | append: '__' | append: faq_popup_key -%}
++{%- endif -%}
+ {% comment %}
+   GAIA - FAQ Section
+   This section works with adding in FAQs (and FAQ Categories) via Shopify's metaobjects:
+@@ -39,7 +45,7 @@
+   {%- endif -%}
+ 
+   {%- if section.settings.use_popup_form
+-    and section.settings.shared_popup_id != blank
++    and faq_popup_id != blank
+     and section.settings.button_text != blank
+   -%}
+     {% render 'component-heading',
+@@ -62,7 +68,7 @@
+     <button
+       type="button"
+       class="open-popup"
+-      data-id="{{ section.settings.shared_popup_id }}"
++      data-id="{{ faq_popup_id }}"
+       style="display:none;"
+       aria-hidden="true"
+     ></button>
+@@ -232,13 +238,13 @@
+   </script>
+ {% endif %}
+ 
+-{%- if section.settings.use_popup_form and section.settings.shared_popup_id != blank -%}
++{%- if section.settings.use_popup_form and faq_popup_id != blank -%}
+   <script>
+     document.addEventListener('DOMContentLoaded', function () {
+       var faqSection = document.getElementById('FaqSection--{{ section.id }}');
+       if (!faqSection) return;
+       var ctaLink = faqSection.querySelector('.section-heading-container a, .section-heading-container button');
+-      var hiddenTrigger = faqSection.querySelector('.open-popup[data-id="{{ section.settings.shared_popup_id }}"]');
++      var hiddenTrigger = faqSection.querySelector('.open-popup[data-id="{{ faq_popup_id }}"]');
+       if (!ctaLink || !hiddenTrigger) return;
+       ctaLink.addEventListener('click', function (e) {
+         e.preventDefault();
+--- a/sections/featured-series.liquid
++++ b/sections/featured-series.liquid
+@@ -132,12 +132,22 @@
+                   button_id: ti_popup_id
+                 %}
+                 {% if block.settings.use_popup_form %}
++                  {% liquid
++                    assign popup_fallback_source = block.settings.button_text | default: block.settings.popup_form_heading | default: block.settings.heading | strip_html | strip | default: 'General Enquiry'
++                    assign popup_purpose = popup_fallback_source | append: ' ' | append: block.settings.popup_form_heading | append: ' ' | append: block.settings.heading | downcase
++                    assign popup_fallback_endpoint = 'xdaqyvop'
++                    if popup_purpose contains 'support' or popup_purpose contains 'report'
++                      assign popup_fallback_endpoint = 'mdenkadn'
++                    endif
++                  %}
+                   {% render 'popup-form',
+                     formId: ti_popup_id,
+                     formData: block.settings.popup_form_snippet,
+                     formSpree: false,
+                     formBackground: 'smoke',
+-                    formHeading: block.settings.popup_form_heading
++                    formHeading: block.settings.popup_form_heading,
++                    fallbackSource: popup_fallback_source,
++                    fallbackEndpoint: popup_fallback_endpoint
+                   %}
+                 {% endif %}
+             {% endcase %}
+--- a/sections/hero-media-background.liquid
++++ b/sections/hero-media-background.liquid
+@@ -411,14 +411,25 @@
+ </div>
+ 
+ {% for block in section.blocks %}
++  {% assign bs = block.settings %}
+   {% if bs.use_popup_form and bs.popup_target_id == blank %}
+-    {% assign popupId = 'Hero-popup--' | append: block.id %}
++    {% liquid
++      assign popupId = 'Hero-popup--' | append: block.id
++      assign popup_fallback_source = bs.cta_label | default: bs.popup_form_heading | default: bs.heading | strip_html | strip | default: 'General Enquiry'
++      assign popup_purpose = popup_fallback_source | append: ' ' | append: bs.popup_form_heading | append: ' ' | append: bs.heading | downcase
++      assign popup_fallback_endpoint = 'xdaqyvop'
++      if popup_purpose contains 'support' or popup_purpose contains 'report'
++        assign popup_fallback_endpoint = 'mdenkadn'
++      endif
++    %}
+     {% render 'popup-form',
+       formId: popupId,
+       formData: bs.popup_form_snippet,
+       formSpree: false,
+       formBackground: 'smoke',
+-      formHeading: bs.popup_form_heading
++      formHeading: bs.popup_form_heading,
++      fallbackSource: popup_fallback_source,
++      fallbackEndpoint: popup_fallback_endpoint
+     %}
+   {% endif %}
+ {% endfor %}
+--- a/sections/image-with-text-new.liquid
++++ b/sections/image-with-text-new.liquid
+@@ -197,16 +197,26 @@
+                 {% if block.settings.popup_target_id != blank %}
+                   {% assign popupId = block.settings.popup_target_id %}
+                 {% else %}
+-                  {% assign popupId = 'textimage-popup--' | append: section.id %}
++                  {% assign popupId = section.id %}
+                 {% endif %}
+                 {% render 'component-button', button_popup: true, button_id: popupId, button_primary_outline: true, background_dark_or_light: block.settings.cta_button_style, button_text: block.settings.cta_label, button_quaternary: true, size: 'md' %}
+                 {% if block.settings.popup_target_id == blank %}
++                  {% liquid
++                    assign popup_fallback_source = block.settings.cta_label | default: block.settings.popup_form_heading | strip_html | strip | default: 'General Enquiry'
++                    assign popup_purpose = popup_fallback_source | append: ' ' | append: block.settings.popup_form_heading | downcase
++                    assign popup_fallback_endpoint = 'xdaqyvop'
++                    if popup_purpose contains 'support' or popup_purpose contains 'report'
++                      assign popup_fallback_endpoint = 'mdenkadn'
++                    endif
++                  %}
+                   {% render 'popup-form',
+                     formId: popupId,
+                     formData: block.settings.popup_form_snippet,
+                     formSpree: false,
+                     formBackground: 'smoke',
+-                    formHeading: block.settings.popup_form_heading
++                    formHeading: block.settings.popup_form_heading,
++                    fallbackSource: popup_fallback_source,
++                    fallbackEndpoint: popup_fallback_endpoint
+                   %}
+                 {% endif %}
+ 
+@@ -1001,4 +1011,4 @@
+     true, background_dark_or_light: block.settings.cta_button_style, button_text:
+     block.settings.cta_label, button_quaternary: true, size: 'md' %}"
+   position: 12166..12402
+-{% endcomment %}+{% endcomment %}
+--- a/sections/main-page.liquid
++++ b/sections/main-page.liquid
+@@ -7,7 +7,11 @@
+       {{ page.title | escape }}
+     </h1>
+     <div class="rte">
+-      {{ page.content | newline_to_br | replace: '[calculator]', '' }}
++      {% if page.handle == 'fibo-lead-form' or page.handle == 'fibo-trade-form' %}
++        {% render 'primal-inquiry-form', formId: section.id, formSource: page.title, formEndpoint: 'https://formspree.io/f/xdaqyvop' %}
++      {% else %}
++        {{ page.content | newline_to_br | replace: '[calculator]', '' }}
++      {% endif %}
+     </div>
+   </div>
+ </div>
+--- a/sections/media-banner.liquid
++++ b/sections/media-banner.liquid
+@@ -96,13 +96,15 @@
+             {% assign popupId = 'Media-popup--' | append: section.id %}
+           {% endif %}
+           {% render 'component-button', button_popup: true, button_id: popupId, button_primary_outline: false, background_dark_or_light: 'light', button_text: section.settings.button_label, button_quaternary: true, size: 'lg' %}
+-          {% if section.settings.popup_target_id == blank and section.settings.popup_form_snippet != blank %}
++          {% if section.settings.popup_target_id == blank %}
+             {% render 'popup-form',
+               formId: popupId,
+               formData: section.settings.popup_form_snippet,
+               formSpree: false,
+               formBackground: 'smoke',
+-              formHeading: section.settings.popup_form_heading
++              formHeading: section.settings.popup_form_heading,
++              fallbackSource: section.settings.button_label,
++              fallbackEndpoint: 'https://formspree.io/f/xdaqyvop'
+             %}
+           {% endif %}
+         {% elsif section.settings.button_link != blank and section.settings.button_label != blank %}
+--- a/sections/popup-form-gym-design.liquid
++++ b/sections/popup-form-gym-design.liquid
+@@ -1,7 +1,12 @@
++{%- assign popup_id = section.id -%}
++{%- if template.suffix == 'gym-planning' -%}
++  {%- assign popup_id = 'gym-design-popup' -%}
++{%- endif -%}
++
+ {{ 'component-popup-form.css' | asset_url | stylesheet_tag }}
+ 
+ <div
+-  id="{{ section.id }}"
++  id="{{ popup_id }}"
+   class="popup-form background--smoke flex"
+ >
+   <div class="text__wrapper">
+@@ -10,7 +15,7 @@
+       <h3>{{ section.settings.heading | escape }}</h3>
+     {%- endif -%}
+ 
+-    <div class="form__close-btn" data-id="{{ section.id }}">
++    <div class="form__close-btn" data-id="{{ popup_id }}">
+       <svg
+         xmlns="http://www.w3.org/2000/svg"
+         width="13"
+@@ -35,8 +40,8 @@
+   document.addEventListener('DOMContentLoaded', function () {
+     if (typeof PopupForm !== 'undefined') {
+       new PopupForm(
+-        '#{{ section.id }}',
+-        '.open-popup[data-id="{{ section.id }}"], .form__close-btn[data-id="{{ section.id }}"]',
++        '#{{ popup_id }}',
++        '.open-popup[data-id="{{ popup_id }}"], .form__close-btn[data-id="{{ popup_id }}"]',
+         'body'
+       );
+     }
+--- a/sections/popup-form-leasing.liquid
++++ b/sections/popup-form-leasing.liquid
+@@ -1,7 +1,12 @@
++{%- assign popup_id = section.id -%}
++{%- if template.suffix == 'gym-planning' -%}
++  {%- assign popup_id = 'gym-planning-leasing-popup' -%}
++{%- endif -%}
++
+ {{ 'component-popup-form.css' | asset_url | stylesheet_tag }}
+ 
+ <div
+-  id="{{ section.id }}"
++  id="{{ popup_id }}"
+   class="popup-form background--smoke flex"
+ >
+   <div class="text__wrapper">
+@@ -10,7 +15,7 @@
+       <h3>{{ section.settings.heading | escape }}</h3>
+     {%- endif -%}
+ 
+-    <div class="form__close-btn" data-id="{{ section.id }}">
++    <div class="form__close-btn" data-id="{{ popup_id }}">
+       <svg
+         xmlns="http://www.w3.org/2000/svg"
+         width="13"
+@@ -35,8 +40,8 @@
+   document.addEventListener('DOMContentLoaded', function () {
+     if (typeof PopupForm !== 'undefined') {
+       new PopupForm(
+-        '#{{ section.id }}',
+-        '.open-popup[data-id="{{ section.id }}"], .form__close-btn[data-id="{{ section.id }}"]',
++        '#{{ popup_id }}',
++        '.open-popup[data-id="{{ popup_id }}"], .form__close-btn[data-id="{{ popup_id }}"]',
+         'body'
+       );
+     }
+--- a/sections/popup-form-section.liquid
++++ b/sections/popup-form-section.liquid
+@@ -26,7 +26,11 @@
+       {% render 'icon-close' %}
+     </div>
+     <div id="hs-form-container--{{ section.id }}">
+-      {{- section.settings.form_data | replace: 'formInstanceId: "1"', hs_instance_id -}}
++      {% if section.settings.form_data != blank %}
++        {{- section.settings.form_data | replace: 'formInstanceId: "1"', hs_instance_id -}}
++      {% else %}
++        {% render 'gym-design-form' %}
++      {% endif %}
+     </div>
+   </div>
+ </div>
+--- a/snippets/component-button.liquid
++++ b/snippets/component-button.liquid
+@@ -37,6 +37,12 @@
+   </a>
+ 
+ {% elsif button_popup == true %}
++  {%- comment -%} Theme copies regenerate template namespaces. Resolve saved section targets in the current template. {%- endcomment -%}
++  {%- if button_id contains 'template--' and button_id contains '__' and button_id contains 'popup_form_' -%}
++    {%- assign popup_section_key = button_id | split: '__' | last -%}
++    {%- assign popup_template_namespace = section.id | split: '__' | first -%}
++    {%- assign button_id = popup_template_namespace | append: '__' | append: popup_section_key -%}
++  {%- endif -%}
+   {% render 'load-css', stylesheet: 'component-popup-form', inline: true %}
+   <button
+     class="button open-popup button-{% if button_primary == true %}primary {% if button_primary_outline %}button-primary--outline{% endif %}{% elsif button_secondary == true %}secondary{% elsif button_quaternary == true %}quaternary {% if button_primary_outline %}button-primary--outline{% endif %}{% else %}tertiary{% endif %} button-{% if button_primary == true %}primary{% elsif button_secondary == true %}secondary{% elsif button_quaternary == true %}quaternary{% else %}tertiary{% endif %}--{{ background_dark_or_light }} button-{{ size | default: 'md'}} {{class}}"
+--- a/snippets/gym-design-form.liquid
++++ b/snippets/gym-design-form.liquid
+@@ -20,7 +20,7 @@
+   action="https://formspree.io/f/xdaqyvop"
+   method="POST"
+   class="isolate"
+-  novalidate="novalidate"
++
+ >
+ 
+   <div class="leasing-grid">
+@@ -99,7 +99,7 @@
+       id="{{ form_id }}-phone"
+       name="phone"
+       inputmode="tel"
+-      pattern="[0-9\-]*"
++
+       placeholder="Phone number"
+       required
+       aria-required="true"
+@@ -288,6 +288,7 @@
+ 
+     form.addEventListener('submit', function (e) {
+       e.preventDefault();
++      if (!form.reportValidity()) return;
+       var btn = form.querySelector('[type="submit"]');
+       btn.disabled = true;
+       btn.textContent = 'Sending...';
+--- a/snippets/leasing-inquiry-form.liquid
++++ b/snippets/leasing-inquiry-form.liquid
+@@ -10,18 +10,18 @@
+   >
+ </div>
+ 
++<div id="{{ form_id }}-success" style="display:none;" class="form-status form__message h5" role="status" aria-live="polite" tabindex="-1">
++  {%- render 'icon-success' -%}
++  Thank you for your inquiry. Our team will be in touch shortly.
++</div>
++
+ <form
+   id="{{ form_id }}"
+   action="https://formspree.io/f/xdaqyvop"
+   method="POST"
+   class="isolate"
+-  novalidate="novalidate"
++
+ >
+-
+-  <div id="{{ form_id }}-success" style="display:none;" class="form-status form__message h5" role="status" aria-live="polite">
+-    {%- render 'icon-success' -%}
+-    Thank you for your inquiry. Our team will be in touch shortly.
+-  </div>
+ 
+   <div class="leasing-grid">
+ 
+@@ -85,7 +85,7 @@
+       id="{{ form_id }}-phone"
+       name="phone"
+       inputmode="tel"
+-      pattern="[0-9\-]*"
++
+       placeholder="Phone number"
+       required
+       aria-required="true"
+@@ -235,6 +235,7 @@
+ 
+     form.addEventListener('submit', function (e) {
+       e.preventDefault();
++      if (!form.reportValidity()) return;
+       var submitBtn = form.querySelector('[type="submit"]');
+       submitBtn.disabled = true;
+       submitBtn.textContent = 'Sending...';
+--- a/snippets/popup-form-sales.liquid
++++ b/snippets/popup-form-sales.liquid
+@@ -88,7 +88,7 @@
+     class="field__input input"
+     placeholder="Phone *"
+     value="{{ customer.phone }}"
+-    pattern="[0-9\-]*"
++    
+     required
+   >
+ 
+--- a/snippets/popup-form.liquid
++++ b/snippets/popup-form.liquid
+@@ -1,4 +1,4 @@
+-{% assign sectionId = 'gym-design-form--' | append: section.id %}
++{% assign sectionId = formId | default: section.id %}
+ <style>
+   #gym-design-form-status--{{ sectionId }} {
+     position: fixed;
+@@ -122,7 +122,7 @@
+           class="field__input input"
+           placeholder="Phone"
+           value="{{ customer.phone }}"
+-          pattern="[0-9\-]*"
++          
+           required
+         >
+ 
+@@ -150,7 +150,7 @@
+ 
+         <label for="ContactFormGym" class="visually-hidden">What sort of gym you looking for?</label>
+         <select name="Gym Type" id="ContactFormGym" class="field__input input" required>
+-          <option selected disabled>Gym type</option>
++          <option value="" selected disabled>Gym type</option>
+           <option value="Home Gym">Home Gym</option>
+           <option value="Garage Gym">Garage Gym</option>
+           <option value="Commercial Gym">Commercial Gym</option>
+@@ -237,7 +237,7 @@
+           //   })
+ 
+           function addClosingX(status) {
+-            status.closest('section').appendChild(status);
++            (status.closest('section') || document.body).appendChild(status);
+             status.querySelector('svg').addEventListener('click', () => {
+               status.innerHTML = '';
+             });
+@@ -247,6 +247,7 @@
+           var form = document.getElementById('gym-design-form--{{ sectionId }}');
+           async function handleSubmit(event) {
+             event.preventDefault();
++            if (!form.reportValidity()) return;
+             var status = document.querySelector('#gym-design-form-status--{{ sectionId }}');
+             var data = new FormData(event.target);
+             fetch(event.target.action, {
+@@ -259,20 +260,20 @@
+               .then(response => {
+                 status.classList.remove('success', 'errors');
+                 if (response.ok) {
+-                  window.lintrk('track', { conversion_id: 10967410 });
++                  try { if (typeof window.lintrk === 'function') window.lintrk('track', { conversion_id: 10967410 }); } catch (trackingError) {}
+                   /*ga('send', {
+                     hitType: 'event',
+                     eventCategory: 'Gym Design',
+                     eventAction: 'Form Submission',
+                     eventValue: 1,
+                   });*/
+-                  gtag('event', 'gym_design_form_submission');
++                  try { if (typeof window.gtag === 'function') window.gtag('event', 'gym_design_form_submission'); } catch (trackingError) {}
+                   status.classList.add('success');
+                   status.innerHTML = `Thanks for your submission. We'll be in touch! {% render 'icon-close' %}`;
+                   addClosingX(status);
+                   //         window.location.href = '/pages/gym-design-submission';
+                   form.reset();
+-                  fbq('track', 'Lead');
++                  try { if (typeof window.fbq === 'function') window.fbq('track', 'Lead'); } catch (trackingError) {}
+                 } else {
+                   response.json().then(data => {
+                     status.classList.add('errors');
+@@ -305,7 +306,12 @@
+         {% render 'icon-close' %}
+       </div>
+       <div id="hs-form-container">
+-        {{- formData -}}
++        {% if formData != blank %}
++          {{- formData -}}
++        {% else %}
++          {% assign fallback_source = fallbackSource | default: formHeading | default: 'Primal US inquiry' %}
++          {% render 'primal-inquiry-form', formId: formId, formSource: fallback_source, formEndpoint: fallbackEndpoint %}
++        {% endif %}
+       </div>
+     {% endif %}
+   </div>
+--- a/snippets/quote-bulk-order.liquid
++++ b/snippets/quote-bulk-order.liquid
+@@ -122,19 +122,25 @@
+           }
+         </style>
+ 
++        {%- capture inquiry_variants -%}
++          [{%- for variant in product.variants -%}{"id":{{ variant.id | json }},"sku":{{ variant.sku | json }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]
++        {%- endcapture -%}
+         <form
+           class="pdp-quote-formspree"
+           action="https://formspree.io/f/xrendkpy"
+           method="POST"
+           id="pdp-custom-quote-form"
++          data-inquiry-variants="{{ inquiry_variants | escape }}"
+         >
+           {%- comment -%} Honeypot spam trap {%- endcomment -%}
+           <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+           {%- comment -%} Hidden context fields {%- endcomment -%}
+-          <input type="hidden" name="_subject" value="Product Quote Request — {{ product.title }}">
+-          <input type="hidden" name="Product" value="{{ product.title }}">
+-          <input type="hidden" name="Product SKU" value="{{ product.selected_or_first_available_variant.sku }}">
++          <input type="hidden" name="_subject" value="Product Quote Request - {{ product.title | escape }}">
++          <input type="hidden" name="Product" value="{{ product.title | escape }}">
++          <input type="hidden" name="Product SKU" value="{{ product.selected_or_first_available_variant.sku | escape }}">
++          <input type="hidden" name="Variant ID" value="{{ product.selected_or_first_available_variant.id }}">
+           <input type="hidden" name="Product URL" value="{{ shop.url }}{{ product.url }}">
++          <input type="hidden" name="page_url" value="{{ canonical_url | default: request.path | escape }}">
+           <input type="hidden" name="Source" value="PDP Custom Quote">
+ 
+           <div class="form-row">
+@@ -220,33 +226,49 @@
+           (function () {
+             var form = document.getElementById('pdp-custom-quote-form');
+             if (!form) return;
++            var busy = false;
++            var submitted = false;
++            var submitButton = form.querySelector('[type="submit"]');
++            var section = form.closest('[id^="shopify-section-"]') || document;
++            var variants = JSON.parse(form.getAttribute('data-inquiry-variants'));
+ 
+             // ── Dynamic SKU update on variant change ──────────────────────
+             // Shopify fires a custom event 'variant:changed' or updates the
+             // [data-sku] element when the variant selector changes.
+             function updateQuoteFormVariant() {
+               // Read the currently selected SKU from the PDP SKU display element
+-              var skuEl = document.querySelector('[data-sku]');
+-              var titleEl = document.querySelector('.product-title');
++              var skuEl = section.querySelector('[data-sku]');
++              var titleEl = section.querySelector('.product-title');
+               var skuInput = form.querySelector('input[name="Product SKU"]');
+               var titleInput = form.querySelector('input[name="Product"]');
+               var subjectInput = form.querySelector('input[name="_subject"]');
+-
+-              if (skuEl && skuInput) {
+-                var sku = skuEl.getAttribute('data-sku') || skuEl.textContent.replace('SKU:', '').trim();
++              var picker = section.querySelector('gaia-variant-selects, gaia-variant-radios, variant-selects, variant-radios');
++              var variantInput = section.querySelector('form[action*="/cart/add"] [name="id"], form[id^="product-form-"] [name="id"]');
++              var variantId = picker && picker.currentVariant ? picker.currentVariant.id : (variantInput && variantInput.value || new URL(window.location.href).searchParams.get('variant'));
++              var variant = variants.find(function (item) { return String(item.id) === String(variantId); });
++
++              if (variant) {
++                skuInput.value = variant.sku || '';
++                form.elements['Variant ID'].value = variant.id;
++              } else if (skuEl && skuInput) {
++                var sku = skuEl.textContent.replace('SKU:', '').trim() || skuEl.getAttribute('data-sku');
+                 skuInput.value = sku;
+               }
++              form.elements.page_url.value = window.location.href;
+               if (titleEl && titleInput) {
+                 var title = titleEl.textContent.trim();
+                 titleInput.value = title;
+-                if (subjectInput) subjectInput.value = 'Product Quote Request \u2014 ' + title;
++                if (subjectInput) subjectInput.value = 'Product Quote Request - ' + title;
+               }
+             }
+ 
+             // Listen for Shopify variant change events
+             document.addEventListener('variant:changed', updateQuoteFormVariant);
++            section.addEventListener('change', function (event) {
++              if (!form.contains(event.target)) updateQuoteFormVariant();
++            });
+             // Also observe the data-sku attribute for mutations (fallback)
+-            var skuEl = document.querySelector('[data-sku]');
++            var skuEl = section.querySelector('[data-sku]');
+             if (skuEl && window.MutationObserver) {
+               new MutationObserver(updateQuoteFormVariant).observe(skuEl, {
+                 attributes: true,
+@@ -259,6 +281,11 @@
+             // ─────────────────────────────────────────────────────────────
+             form.addEventListener('submit', function (e) {
+               e.preventDefault();
++              if (busy || submitted || !form.reportValidity()) return;
++              busy = true;
++              submitButton.disabled = true;
++              form.setAttribute('aria-busy', 'true');
++              updateQuoteFormVariant();
+               var data = new FormData(form);
+               fetch(form.action, {
+                 method: 'POST',
+@@ -267,6 +294,7 @@
+               })
+                 .then(function (response) {
+                   if (response.ok) {
++                    submitted = true;
+                     form.querySelectorAll('.form-row, .field-group, .submit-btn').forEach(function (el) {
+                       el.style.display = 'none';
+                     });
+@@ -277,6 +305,11 @@
+                 })
+                 .catch(function () {
+                   alert('There was a problem submitting your request. Please try again or contact us directly.');
++                })
++                .finally(function () {
++                  busy = false;
++                  submitButton.disabled = submitted;
++                  form.removeAttribute('aria-busy');
+                 });
+             });
+           })();
+@@ -340,7 +373,8 @@
+       {% if block.settings.bulk_hs != blank %}
+         {{ block.settings.bulk_hs }}
+       {% else %}
+-        {% render 'contact-form', show_source: true, product: product, source: 'PDP Bulk quote' %}
++        {% assign inquiry_form_id = 'pdp-bulk-quote-form-' | append: section.id | append: '-' | append: block.id %}
++        {% render 'primal-product-inquiry-form', formId: inquiry_form_id, product: product, source: 'PDP Bulk quote', submit_label: block.settings.bulk_cta %}
+       {% endif %}
+     </div>
+ 
+@@ -381,7 +415,8 @@
+       {% if block.settings.quote_hs != blank %}
+         {{ block.settings.quote_hs }}
+       {% else %}
+-        {% render 'contact-form', show_source: true, product: product, source: 'PDP Request quote' %}
++        {% assign inquiry_form_id = 'pdp-request-quote-form-' | append: section.id | append: '-' | append: block.id %}
++        {% render 'primal-product-inquiry-form', formId: inquiry_form_id, product: product, source: 'PDP Request quote', submit_label: block.settings.quote_cta %}
+       {% endif %}
+     </div>
+   {% endif %}
+--- /dev/null
++++ b/snippets/primal-product-inquiry-form.liquid
+@@ -0,0 +1,185 @@
++{%- comment -%} PDP lead forms only. Keep the purpose-specific Formspree endpoint and context keys. {%- endcomment -%}
++<style>
++  [data-primal-product-inquiry] { display: flex; flex-direction: column; gap: 16px; width: 100%; }
++  [data-primal-product-inquiry] .primal-inquiry-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
++  [data-primal-product-inquiry] .primal-inquiry-field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
++  [data-primal-product-inquiry] .primal-inquiry-wide { grid-column: 1 / -1; }
++  [data-primal-product-inquiry] input:not([type="hidden"]),
++  [data-primal-product-inquiry] select,
++  [data-primal-product-inquiry] textarea { width: 100%; padding: 16px; border: 1px solid #e5e7eb; border-radius: 6px; background: #fcfcfd; color: #333; font: inherit; box-sizing: border-box; }
++  [data-primal-product-inquiry] textarea { min-height: 120px; resize: vertical; }
++  [data-primal-product-inquiry] .primal-inquiry-success { padding: 16px; background: #f0fdf4; color: #166534; }
++  [data-primal-product-inquiry] .primal-inquiry-error { color: #b91c1c; }
++  [data-primal-product-inquiry] [hidden] { display: none !important; }
++  @media screen and (max-width: 749px) {
++    [data-primal-product-inquiry] .primal-inquiry-fields { grid-template-columns: minmax(0, 1fr); }
++  }
++</style>
++{%- capture inquiry_variants -%}
++  [{%- for variant in product.variants -%}{"id":{{ variant.id | json }},"sku":{{ variant.sku | json }}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]
++{%- endcapture -%}
++<form id="{{ formId | escape }}" data-primal-product-inquiry data-inquiry-variants="{{ inquiry_variants | escape }}" action="https://formspree.io/f/xrendkpy" method="POST">
++  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
++  <input type="hidden" name="_subject" value="{{ source | escape }} - {{ product.title | escape }}">
++  <input type="hidden" name="Product" value="{{ product.title | escape }}">
++  <input type="hidden" name="Product SKU" value="{{ product.selected_or_first_available_variant.sku | escape }}">
++  <input type="hidden" name="Variant ID" value="{{ product.selected_or_first_available_variant.id }}">
++  <input type="hidden" name="Product URL" value="{{ shop.url }}{{ product.url }}">
++  <input type="hidden" name="Source" value="{{ source | escape }}">
++  <input type="hidden" name="page_url" value="{{ canonical_url | default: request.path | escape }}">
++  <input type="hidden" name="page_title" value="{{ page_title | default: product.title | escape }}">
++  <input type="hidden" name="page_type" value="{{ request.page_type | escape }}">
++  <div class="primal-inquiry-fields">
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-name">Name *</label>
++      <input id="{{ formId | escape }}-name" type="text" name="Name" autocomplete="name" required>
++    </div>
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-email">Email *</label>
++      <input id="{{ formId | escape }}-email" type="email" name="Email" autocomplete="email" required>
++    </div>
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-phone">Phone *</label>
++      <input id="{{ formId | escape }}-phone" type="tel" name="Phone" autocomplete="tel" required>
++    </div>
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-quantity">Quantity required *</label>
++      <input id="{{ formId | escape }}-quantity" type="number" name="Quantity Required" min="1" step="1" required>
++    </div>
++    <div class="primal-inquiry-field primal-inquiry-wide">
++      <label for="{{ formId | escape }}-company">Company / Gym Name *</label>
++      <input id="{{ formId | escape }}-company" type="text" name="Company / Gym Name" autocomplete="organization" required>
++    </div>
++    <div class="primal-inquiry-field primal-inquiry-wide">
++      <label for="{{ formId | escape }}-market-segment">Market Segment *</label>
++      <select id="{{ formId | escape }}-market-segment" name="market_segment" required aria-required="true">
++        <option value="">Select a market segment</option>
++        <option value="Clubs">Clubs</option>
++        <option value="Corporate Office">Corporate Office</option>
++        <option value="Education">Education</option>
++        <option value="Enterprise Corporate Wellness">Enterprise Corporate Wellness</option>
++        <option value="Enterprise Fitness">Enterprise Fitness</option>
++        <option value="Federal Government">Federal Government</option>
++        <option value="Fitness">Fitness</option>
++        <option value="Healthcare">Healthcare</option>
++        <option value="Higher Education">Higher Education</option>
++        <option value="Home">Home</option>
++        <option value="Hospitality">Hospitality</option>
++        <option value="International">International</option>
++        <option value="Local Government">Local Government</option>
++        <option value="Multifamily">Multifamily</option>
++        <option value="Recreation">Recreation</option>
++        <option value="Sports">Sports</option>
++        <option value="Sports Performance">Sports Performance</option>
++        <option value="YMCA & Non-Profit">YMCA & Non-Profit</option>
++      </select>
++    </div>
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-city">City</label>
++      <input id="{{ formId | escape }}-city" type="text" name="city" autocomplete="address-level2">
++    </div>
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-state">State</label>
++      <input id="{{ formId | escape }}-state" type="text" name="state" autocomplete="address-level1">
++    </div>
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-country">Country</label>
++      <input id="{{ formId | escape }}-country" type="text" name="country" autocomplete="country-name">
++    </div>
++    <div class="primal-inquiry-field">
++      <label for="{{ formId | escape }}-zip">ZIP Code</label>
++      <input id="{{ formId | escape }}-zip" type="text" name="zip_code" autocomplete="postal-code">
++    </div>
++    <div class="primal-inquiry-field primal-inquiry-wide">
++      <label for="{{ formId | escape }}-website">Website (optional)</label>
++      <input id="{{ formId | escape }}-website" type="url" name="website" autocomplete="url">
++    </div>
++    <div class="primal-inquiry-field primal-inquiry-wide">
++      <label for="{{ formId | escape }}-message">Additional information or requirements (optional)</label>
++      <textarea id="{{ formId | escape }}-message" name="Message" rows="4"></textarea>
++    </div>
++  </div>
++  <p class="primal-inquiry-success" role="status" tabindex="-1" hidden>Thank you! Your quote request has been received. A member of our team will be in touch shortly.</p>
++  <p class="primal-inquiry-error" role="alert" hidden>There was a problem submitting your request. Please try again or contact us directly.</p>
++  <button type="submit" class="button button-secondary button-secondary--light">{{ submit_label | default: 'Get a Quote' | escape }}</button>
++</form>
++<script>
++  (function () {
++    var form = document.currentScript.previousElementSibling;
++    if (!form || !form.matches('[data-primal-product-inquiry]')) return;
++    var section = form.closest('[id^="shopify-section-"]') || document;
++    var variants = JSON.parse(form.getAttribute('data-inquiry-variants'));
++    var busy = false;
++    var submitted = false;
++    var button = form.querySelector('[type="submit"]');
++    var error = form.querySelector('.primal-inquiry-error');
++    var success = form.querySelector('.primal-inquiry-success');
++    var buttonText = button.textContent;
++    function setVariant(variant) {
++      if (!variant || !variants.some(function (item) { return String(item.id) === String(variant.id); })) return;
++      form.elements['Variant ID'].value = variant.id;
++      form.elements['Product SKU'].value = variant.sku || '';
++    }
++    function syncContext(event) {
++      var picker = section.querySelector('gaia-variant-selects, gaia-variant-radios, variant-selects, variant-radios, [data-variant-selector]');
++      var detail = event && event.detail;
++      var eventVariant = detail && (detail.variant || detail.selectedVariant || (detail.data && detail.data.variant));
++      if (eventVariant) {
++        setVariant(eventVariant);
++      } else if (picker && picker.currentVariant) {
++        setVariant(picker.currentVariant);
++      } else {
++        var input = section.querySelector('form[action*="/cart/add"] [name="id"], form[id^="product-form-"] [name="id"]');
++        var id = input && input.value || new URL(window.location.href).searchParams.get('variant');
++        var selected = variants.find(function (item) { return String(item.id) === String(id); });
++        if (selected) setVariant(selected);
++      }
++      form.elements.page_url.value = window.location.href;
++    }
++    section.addEventListener('change', function (event) {
++      if (form.contains(event.target)) return;
++      syncContext();
++      window.requestAnimationFrame(function () { syncContext(); });
++    });
++    ['variantchanges', 'variant:change', 'variant:changed', 'variant-change', 'variantChange', 'variantChanged'].forEach(function (name) {
++      document.addEventListener(name, function (event) {
++        var detail = event.detail || {};
++        var sectionId = detail.sectionId || detail.section_id || (detail.data && detail.data.sectionId);
++        if (sectionId && section.id !== 'shopify-section-' + sectionId) return;
++        if (event.target !== document && event.target !== document.body && !section.contains(event.target)) return;
++        syncContext(event);
++      });
++    });
++    window.addEventListener('popstate', function () { syncContext(); });
++    syncContext();
++    form.addEventListener('submit', function (event) {
++      event.preventDefault();
++      if (busy || submitted || !form.reportValidity()) return;
++      busy = true;
++      button.disabled = true;
++      button.textContent = 'Sending...';
++      form.setAttribute('aria-busy', 'true');
++      error.hidden = true;
++      syncContext();
++      fetch(form.action, {
++        method: 'POST',
++        body: new FormData(form),
++        headers: { Accept: 'application/json' }
++      }).then(function (response) {
++        if (!response.ok) throw new Error('Submission failed');
++        submitted = true;
++        form.querySelector('.primal-inquiry-fields').hidden = true;
++        button.hidden = true;
++        success.hidden = false;
++        success.focus();
++      }).catch(function () {
++        error.hidden = false;
++      }).finally(function () {
++        busy = false;
++        form.removeAttribute('aria-busy');
++        button.disabled = submitted;
++        button.textContent = buttonText;
++      });
++    });
++  })();
++</script>
+--- /dev/null
++++ b/snippets/primal-inquiry-form.liquid
+@@ -0,0 +1,90 @@
++{%- assign inquiry_id = 'PrimalInquiry--' | append: formId -%}
++{%- assign inquiry_endpoint = formEndpoint | default: 'https://formspree.io/f/xdaqyvop' -%}
++{%- if inquiry_endpoint == 'mdenkadn' or inquiry_endpoint == 'xdaqyvop' -%}
++  {%- assign inquiry_endpoint = 'https://formspree.io/f/' | append: inquiry_endpoint -%}
++{%- endif -%}
++{%- assign inquiry_source = formSource | default: 'Primal US inquiry' | strip_html -%}
++<form id="{{ inquiry_id | escape }}" action="{{ inquiry_endpoint | escape }}" method="POST" data-primal-inquiry>
++  <input type="hidden" name="_subject" value="{{ inquiry_source | escape }} - Primal Strength US">
++  <input type="hidden" name="form_source" value="{{ inquiry_source | escape }}">
++  <input type="hidden" name="page_url" value="{{ canonical_url | escape }}">
++  <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
++  <div data-inquiry-fields>
++    <div class="field"><label for="{{ inquiry_id }}-name">Full name *</label><input id="{{ inquiry_id }}-name" class="field__input" type="text" name="name" autocomplete="name" required></div>
++    <div class="field"><label for="{{ inquiry_id }}-email">Email *</label><input id="{{ inquiry_id }}-email" class="field__input" type="email" name="email" autocomplete="email" required></div>
++    <div class="field"><label for="{{ inquiry_id }}-phone">Phone *</label><input id="{{ inquiry_id }}-phone" class="field__input" type="tel" name="phone" autocomplete="tel" required></div>
++    <div class="field"><label for="{{ inquiry_id }}-company">Company / Gym name</label><input id="{{ inquiry_id }}-company" class="field__input" type="text" name="company" autocomplete="organization"></div>
++    <div class="field"><label for="{{ inquiry_id }}-city">City</label><input id="{{ inquiry_id }}-city" class="field__input" type="text" name="city" autocomplete="address-level2"></div>
++    <div class="field"><label for="{{ inquiry_id }}-state">State</label><input id="{{ inquiry_id }}-state" class="field__input" type="text" name="state" autocomplete="address-level1"></div>
++    <div class="field"><label for="{{ inquiry_id }}-country">Country</label><input id="{{ inquiry_id }}-country" class="field__input" type="text" name="country" autocomplete="country-name"></div>
++    <div class="field"><label for="{{ inquiry_id }}-zip">ZIP code</label><input id="{{ inquiry_id }}-zip" class="field__input" type="text" name="zip_code" autocomplete="postal-code"></div>
++    <div class="field"><label for="{{ inquiry_id }}-website">Website (optional)</label><input id="{{ inquiry_id }}-website" class="field__input" type="url" name="website" autocomplete="url"></div>
++    <div class="field market-segment-field">
++      <label for="{{ inquiry_id }}-market-segment">Market Segment *</label>
++      <select id="{{ inquiry_id }}-market-segment" class="field__input" name="market_segment" required aria-required="true">
++        <option value="">Select a market segment</option>
++        <option value="Clubs">Clubs</option>
++        <option value="Corporate Office">Corporate Office</option>
++        <option value="Education">Education</option>
++        <option value="Enterprise Corporate Wellness">Enterprise Corporate Wellness</option>
++        <option value="Enterprise Fitness">Enterprise Fitness</option>
++        <option value="Federal Government">Federal Government</option>
++        <option value="Fitness">Fitness</option>
++        <option value="Healthcare">Healthcare</option>
++        <option value="Higher Education">Higher Education</option>
++        <option value="Home">Home</option>
++        <option value="Hospitality">Hospitality</option>
++        <option value="International">International</option>
++        <option value="Local Government">Local Government</option>
++        <option value="Multifamily">Multifamily</option>
++        <option value="Recreation">Recreation</option>
++        <option value="Sports">Sports</option>
++        <option value="Sports Performance">Sports Performance</option>
++        <option value="YMCA & Non-Profit">YMCA & Non-Profit</option>
++      </select>
++    </div>
++    <div class="field"><label for="{{ inquiry_id }}-message">Message *</label><textarea id="{{ inquiry_id }}-message" class="text-area field__input" name="message" rows="5" required></textarea></div>
++  </div>
++  <p data-inquiry-success role="status" tabindex="-1" hidden>Thank you! Your inquiry has been received. Our team will be in touch shortly.</p>
++  <p data-inquiry-error role="alert" hidden>There was a problem submitting your inquiry. Please try again or contact us directly.</p>
++  <button type="submit" class="button button-secondary button-secondary--light">Submit inquiry</button>
++</form>
++<style>
++  [data-primal-inquiry] { width: 100%; }
++  [data-primal-inquiry] .field { display: flex; flex-direction: column; margin-bottom: 16px; min-width: 0; }
++  [data-primal-inquiry] label { margin-bottom: 6px; }
++  [data-primal-inquiry] input, [data-primal-inquiry] select, [data-primal-inquiry] textarea { max-width: 100%; width: 100%; box-sizing: border-box; }
++  [data-primal-inquiry] [hidden] { display: none !important; }
++</style>
++<script>
++(function () {
++  var script = document.currentScript;
++  var form = script.previousElementSibling.previousElementSibling;
++  if (!form || !form.matches('[data-primal-inquiry]')) return;
++  var busy = false;
++  var submitted = false;
++  var button = form.querySelector('[type="submit"]');
++  var success = form.querySelector('[data-inquiry-success]');
++  var error = form.querySelector('[data-inquiry-error]');
++  form.addEventListener('submit', function (event) {
++    event.preventDefault();
++    if (busy || submitted || !form.reportValidity()) return;
++    busy = true;
++    button.disabled = true;
++    error.hidden = true;
++    form.setAttribute('aria-busy', 'true');
++    form.elements.page_url.value = window.location.href;
++    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
++      .then(function (response) {
++        if (!response.ok) throw new Error('Submission failed');
++        submitted = true;
++        form.querySelector('[data-inquiry-fields]').hidden = true;
++        button.hidden = true;
++        success.hidden = false;
++        success.focus();
++      })
++      .catch(function () { error.hidden = false; })
++      .finally(function () { busy = false; button.disabled = submitted; form.removeAttribute('aria-busy'); });
++  });
++})();
++</script>
