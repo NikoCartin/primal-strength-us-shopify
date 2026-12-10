@@ -1,5 +1,11 @@
 # Changelog
 
+## December 9, 2026 local / December 10 UTC: Contact-page fixes live
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+At explicit user approval, deployed only the three reviewed Contact-page settings to existing live theme `142304510051` at 01:53:03 UTC. Fresh live baseline, guarded merge, one-file allowlist and `--nodelete` preserved unrelated theme content. Live readback matched the release exactly. Independent source review and live desktop/mobile acceptance passed, with 24 intercepted requests and zero real submissions. The development theme was not published. Sent the concise live-page follow-up directly to Lou and John, Gmail message `1a25da9522c8c078`. HubSpot Enterprise confirmation and actual backend receipt, notification and owner tests remain pending; no backend rule, subscription or loader was changed. See the [live release record](workstreams/2026-12-10-contact-page-follow-up/README.md). P341 remains In progress for the backend items.
+
 ## December 9, 2026 local / December 10 UTC: Contact-page frontend fixes staged
 
 **Author:** Nicolas Cartin Reyes, Lead Dev

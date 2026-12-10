@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "scope": "read-only independent source review; no deployment, browser, or messaging",
+  "files": {
+    "baseline": "/home/ubuntu/primal-contact-request-2026-12-10/release-baseline/templates/page.contact-us.json",
+    "guarded_output": "/home/ubuntu/primal-contact-request-2026-12-10/release-work/templates/page.contact-us.json",
+    "reviewed_preview": "/home/ubuntu/primal-contact-request-2026-12-10/work/templates/page.contact-us.json"
+  },
+  "checks": {
+    "baseline_to_guarded_leaf_change_count": 3,
+    "baseline_to_guarded_changed_paths": [
+      "sections.featured_series_7gfPFh.blocks.text_image_KCVhAC.settings.popup_form_snippet",
+      "sections.featured_series_7gfPFh.blocks.text_image_QazRRV.settings.popup_form_snippet",
+      "sections.image_with_text_new_VmzLqV.blocks.contact_kEFtAV.settings.email"
+    ],
+    "allowlisted_changed_paths": [
+      "sections.image_with_text_new_VmzLqV.blocks.contact_kEFtAV.settings.email",
+      "sections.featured_series_7gfPFh.blocks.text_image_KCVhAC.settings.popup_form_snippet",
+      "sections.featured_series_7gfPFh.blocks.text_image_QazRRV.settings.popup_form_snippet"
+    ],
+    "guarded_values_match_reviewed_preview": true,
+    "non_allowlisted_changes": 0,
+    "route_validation_loader_or_other_setting_changes": 0,
+    "guarded_vs_preview_non_allowlisted_changes": 0,
+    "inline_scripts_checked": 6,
+    "inline_scripts_syntax_passed": true,
+    "inline_script_results": [
+      {
+        "file": "baseline",
+        "path": "sections.featured_series_7gfPFh.blocks.text_image_KCVhAC.settings.popup_form_snippet",
+        "script_index": 1,
+        "passed": true,
+        "stderr": ""
+      },
+      {
+        "file": "baseline",
+        "path": "sections.featured_series_7gfPFh.blocks.text_image_QazRRV.settings.popup_form_snippet",
+        "script_index": 1,
+        "passed": true,
+        "stderr": ""
+      },
+      {
+        "file": "release-work",
+        "path": "sections.featured_series_7gfPFh.blocks.text_image_KCVhAC.settings.popup_form_snippet",
+        "script_index": 1,
+        "passed": true,
+        "stderr": ""
+      },
+      {
+        "file": "release-work",
+        "path": "sections.featured_series_7gfPFh.blocks.text_image_QazRRV.settings.popup_form_snippet",
+        "script_index": 1,
+        "passed": true,
+        "stderr": ""
+      },
+      {
+        "file": "reviewed-preview",
+        "path": "sections.featured_series_7gfPFh.blocks.text_image_KCVhAC.settings.popup_form_snippet",
+        "script_index": 1,
+        "passed": true,
+        "stderr": ""
+      },
+      {
+        "file": "reviewed-preview",
+        "path": "sections.featured_series_7gfPFh.blocks.text_image_QazRRV.settings.popup_form_snippet",
+        "script_index": 1,
+        "passed": true,
+        "stderr": ""
+      }
+    ]
+  },
+  "value_fingerprints": {
+    "sections.image_with_text_new_VmzLqV.blocks.contact_kEFtAV.settings.email": {
+      "baseline_sha256": "1a37b9b2ab1cb4543e792094a2ccfbfb46282eb7adfb094d0cc9c372120dda90",
+      "guarded_sha256": "589c57aab7f6e86fd76c1a3911738a62897f2c83018d6ef2e0b83b5bb056b04a",
+      "reviewed_sha256": "589c57aab7f6e86fd76c1a3911738a62897f2c83018d6ef2e0b83b5bb056b04a"
+    },
+    "sections.featured_series_7gfPFh.blocks.text_image_KCVhAC.settings.popup_form_snippet": {
+      "baseline_sha256": "0fc2291935908510c3d1f365a9a3a8718c5ec32ff7aec62b340c9ef82fc61495",
+      "guarded_sha256": "453fe2964be6439d0c83c70b4467ee2f96e7024953e4c3340f95034899d466ed",
+      "reviewed_sha256": "453fe2964be6439d0c83c70b4467ee2f96e7024953e4c3340f95034899d466ed"
+    },
+    "sections.featured_series_7gfPFh.blocks.text_image_QazRRV.settings.popup_form_snippet": {
+      "baseline_sha256": "9ba92abb4081b31deff33f7dace741786d5b05e4600640c4ed94b27e5b1b9ce2",
+      "guarded_sha256": "ef8edc9049312082f2751c98203dec81aa57d2b41a9235bd7fb54770f235112c",
+      "reviewed_sha256": "ef8edc9049312082f2751c98203dec81aa57d2b41a9235bd7fb54770f235112c"
+    }
+  },
+  "issues": []
+}

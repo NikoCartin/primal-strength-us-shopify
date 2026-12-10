@@ -29,7 +29,7 @@ November correspondence also requested Home inquiries for Randy. The accompanyin
 
 ## Current Primal Formspree configuration
 
-Direct read-only My Browser inspection verified both native HubSpot actions enabled, with Overwrite Contact on. Primal sales form `xdaqyvop`, named PRIMAL STORE, uses Lead Status New and lifecycle Lead. Contact Support form `mdenkadn` uses Lead Status New and lifecycle Customer. Sales email notifications go to the commercial mailbox; Support's backend recipient is `rgarrison@echelonfit.com`. These settings were not changed. No new submission or end-to-end receipt test was performed. [11] [12]
+Direct read-only My Browser inspection verified both native HubSpot actions enabled, with Overwrite Contact on. Primal sales form `xdaqyvop`, named PRIMAL STORE, uses Lead Status New and lifecycle Lead. Contact Support form `mdenkadn` uses Lead Status New and lifecycle Customer. The Sales configured email action names `commercialsales@echelonfit.com`; Support's configured backend recipient is `rgarrison@echelonfit.com`. Saved rules determine actual notification delivery, so the configured Sales action alone does not establish shared-mailbox receipt. These settings were not changed. No new submission or end-to-end receipt test was performed. [11] [12]
 
 Primal sales still has six saved email rules against `market_segment`. Their literal conditions and keyword values were inspected on December 10 at approximately 01:33 UTC: [13]
 
@@ -40,7 +40,7 @@ Primal sales still has six saved email rules against `market_segment`. Their lit
 - `loganlentine@echelonfit.com`: field contains the same keyword string used for Joshua Voss.
 - `rgarrison@echelonfit.com`: field contains `Home`.
 
-These are email rules, not HubSpot owner actions. The comma-separated keyword strings are recorded literally; no live matching test was run. They should be checked before changing dropdown values or treating the chart as an executable rule map.
+These are email rules, not HubSpot owner actions. The comma-separated keyword strings are recorded literally; no live matching test was run. Runtime matching for the newly approved dropdown values and notification recipients remains a backend acceptance item. The chart does not replace the saved executable rule map.
 
 ## Starter plan and expired Professional trial
 
@@ -58,7 +58,9 @@ HubSpot's account administrator or support needs to confirm the original workflo
 
 At the user's subsequent direction, a reply was sent directly to Lou and John in John's forwarded Contact-page thread on December 10 at approximately 01:41 UTC. It asks them to confirm whether to proceed with HubSpot Enterprise before restoring owner-assignment routing. Enterprise approval is now the pending business decision; no alternate plan or replacement was selected. The reply explains the existing native Formspree contact route, current Starter workflow lock and unconfirmed deletion status. It proposes recovery checks, exact routing recovery and both-form testing after their decision. [19]
 
-The missing storefront tracking loader does not explain the absence of the existing server-side contact integration. Adding non-HubSpot collection would not restore the locked owner-assignment workflow. The requested frontend email and segment differences remain pending separately. No second collection route, form submission or owner change was made. The only outgoing email in this investigation was the subsequently authorized Enterprise confirmation request above. The earlier documentation implication that Primal lacked a HubSpot route has been corrected. [11] [12] [18]
+The missing storefront tracking loader does not explain the absence of the existing server-side contact integration. Adding non-HubSpot collection would not restore the locked owner-assignment workflow. The earlier documentation implication that Primal lacked a HubSpot route has been corrected. No second collection route, real form submission or owner change was made. [11] [12] [18]
+
+At explicit user approval, the three frontend email and segment corrections were deployed separately at 01:53:03 UTC and passed live desktop/mobile checks with intercepted requests. The [live release record](../2026-12-10-contact-page-follow-up/README.md) and tracker P341 record that completed frontend scope. A concise follow-up was sent directly to Lou and John at 01:55 UTC with the live page and pending Enterprise/backend tests. Actual email delivery, HubSpot receipt and owner assignment remain untested. [20]
 
 ## References
 
@@ -81,3 +83,4 @@ The missing storefront tracking loader does not explain the absence of the exist
 [17]: https://knowledge.hubspot.com/workflows/choose-your-workflow-actions "HubSpot record editing and owner rotation workflow actions"
 [18]: https://us.primalstrength.com/pages/contact "Primal Contact page frontend checked December 10 at 01:17 UTC"
 [19]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a25d9cd49ddaf60 "Authorized reply sent to Lou and John requesting Enterprise confirmation"
+[20]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a25da9522c8c078 "Authorized live Contact-page deployment follow-up sent to Lou and John"
