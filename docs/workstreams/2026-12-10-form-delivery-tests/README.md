@@ -58,3 +58,9 @@ The proposed meeting with HubSpot Sales is to confirm exactly one Sales Hub Prof
 The private workspace contains the live inspection JSON, real request/response log, nine primary test cases, supplementary quantity/duplicate tests, private CRM observations and Formspree browser receipts. Customer submission tables and raw CRM responses are not published to GitHub. The independent source review checked saved release files and was supplemented by fresh live rendering and real receipt tests in this task.
 
 [Live Primal US Contact page](https://us.primalstrength.com/pages/contact) · [Sales Formspree submissions](https://formspree.io/forms/xdaqyvop/submissions) · [Support submissions](https://formspree.io/forms/mdenkadn/submissions) · [Product Quote submissions](https://formspree.io/forms/xrendkpy/submissions) · [Tracker P341](https://docs.google.com/spreadsheets/d/1G6y-j6zifFepKyy4PQ7irN9DoKcS_Nxto9_xKoEAyPU/edit#gid=493767023&range=A369:J369)
+
+## Follow-up communication, December 10 at 18:13 UTC
+
+The revised follow-up was confirmed sent by Gmail to Lou Lentine and John Santo, copying Lauren Foundos, in thread `1a260f69e09c3fde`, message `1a261289b2c3e5a4`. It contains the original Contact-routing context, the proposed one-Sales-Professional-seat USD90/month discussion, verified receipt results and remaining gaps. Personal GitHub links and mentions were removed as requested. Only the two HubSpot test Contact links were included. The user requested a draft update; the Gmail confirmation operation returned Sent and thread readback confirms Sent by user, not a saved draft. No further message was sent. Reply watching is not enabled for this thread.
+
+[Verified follow-up in Gmail](https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a261289b2c3e5a4).
