@@ -4,6 +4,8 @@
 
 Nico's emails explicitly explain the original workflow: Primal submissions pass through Formspree, create or update HubSpot Contacts, then receive market-segment-based owner assignment. HubSpot currently locks the Workflows tool behind an upgrade screen. Account and Billing lists Starter Customer Platform. Permanent deletion of the original workflow has not been verified. [1] [2] [3] [4]
 
+**December 10, 17:40 UTC acceptance update:** Four user-authorized labeled inquiries created HubSpot Contacts through the existing native route. Formspree reports main commercial-mailbox delivery for Sales, product Quote and generic Contact; the Support rule delivered to Randy. Product/company/quantity mapping and source attribution remain open. Contact Sales rapid double-submit protection failed, while the product fallback guard passed. Workflow access is still locked; associated sales Lead creation and automatic owner routing are not accepted. The Sales test later showed John Sweeney ownership and a reply, but its assignment mechanism was not verified. No subscription, integration setting, owner or theme source was changed. See the [controlled test record](../2026-12-10-form-delivery-tests/README.md). Earlier zero-submission and pending-receipt statements below describe the original inspection and release checkpoints.
+
 ## Emails explaining the workflow
 
 The July 24 planning email separates Formspree's per-form OAuth contact integration from HubSpot's property-triggered routing workflows. On August 31, Nico wrote that submissions would be routed to the appropriate individual by market segment. He explicitly stated that he created the workflow that day. [5] [1]

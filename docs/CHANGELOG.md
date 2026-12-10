@@ -1,5 +1,13 @@
 # Changelog
 
+## December 10, 2026: controlled form receipt tests before HubSpot cost reply
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+At user direction, ran desktop/mobile validation, mocked HTTP/network/retry checks and four real labeled inquiries through Primal's existing Sales, Support, Product Quote and generic Contact forms. All four created HubSpot Contacts. Formspree reports commercial-mailbox delivery for Sales, Quote and generic Contact, with the Support rule delivered to Randy. No theme source, subscription, integration setting or owner was changed. The Sales test later showed John Sweeney ownership and his reply, without a verified automated assignment mechanism.
+
+Reproduced the Product Quote company-mapping gap; Product and Quantity have no dedicated Contact properties in the current schema. Requested tracking loader is absent and processed test traffic sources remain Offline. Product quantity and rapid-submit guards passed, while Contact Sales double-submit protection failed on both viewports. Other form routes retain old segment labels. Workflows remain locked behind Professional, so routing restoration and separate Lead creation cannot be accepted yet. P341 stays In progress. See the [sanitized test record](workstreams/2026-12-10-form-delivery-tests/README.md). Lou's meeting/one-seat USD90 pricing reply is pending user send confirmation at this checkpoint.
+
 ## December 10, 2026: Primal address handoff and sales Lead workflow requirements
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
