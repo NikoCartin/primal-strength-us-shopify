@@ -1,10 +1,16 @@
 # Changelog
 
+## December 9, 2026 local / December 10 UTC: Contact-page frontend fixes staged
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Prepared the top commercial email, both Support error email branches and both requested market-segment dropdown changes while awaiting Lou and John's Enterprise confirmation. Uploaded only `templates/page.contact-us.json` to unpublished preview `190343086179`. Independent source and JavaScript checks passed. Both forms passed desktop and mobile QA with 24 intercepted requests and zero real submissions. Preview readback matched exactly; the live template is unchanged. Existing Formspree routes and required validation are preserved. No HubSpot loader, backend notification rule, owner setting or subscription change was made. Live deployment and backend acceptance remain pending. See the [preview and scoped change record](workstreams/2026-12-10-contact-page-follow-up/README.md). Tracker P341 records this follow-up separately from the completed form repair.
+
 ## December 9, 2026 local / December 10 UTC: existing Formspree route and HubSpot plan lock
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
 
-Corrected the earlier implication that a missing storefront HubSpot loader meant Primal submissions had no HubSpot route. Direct read-only My Browser inspection verified enabled native HubSpot contact actions on both Contact forms. Recovered Nico's August 31 workflow creation email and October 13 contact-owner routing explanation. Current HubSpot Account and Billing lists Starter Customer Platform; Workflows redirects to an upgrade lock. Gmail identifies an expired Sales Hub Professional trial, not a verified paid Enterprise cancellation. Workflow deletion and recovery eligibility require provider confirmation. No integration, owner, subscription, storefront or email change was made. See the [routing logic and current access findings](workstreams/2026-12-10-formspree-hubspot-routing/README.md).
+Corrected the earlier implication that a missing storefront HubSpot loader meant Primal submissions had no HubSpot route. Direct read-only My Browser inspection verified enabled native HubSpot contact actions on both Contact forms. Recovered Nico's August 31 workflow creation email and October 13 contact-owner routing explanation. Current HubSpot Account and Billing lists Starter Customer Platform; Workflows redirects to an upgrade lock. Gmail identifies an expired Sales Hub Professional trial, not a verified paid Enterprise cancellation. Workflow deletion and recovery eligibility require provider confirmation. No integration, owner, subscription or storefront change was made during that inspection. At subsequent user direction, an Enterprise confirmation request was sent directly to Lou and John. See the [routing logic and current access findings](workstreams/2026-12-10-formspree-hubspot-routing/README.md).
 
 ## December 9, 2026 local / December 10 UTC: checkout shipping tests and PXD2 variant follow-up
 
