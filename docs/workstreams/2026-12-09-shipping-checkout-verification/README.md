@@ -40,7 +40,7 @@ The November 30 catalog expansion explicitly authorized purchase availability fo
 
 The import plan explicitly recorded `no_verified_media_supplied`. Its submitted product input contained no image files, and the saved initial public record already had an empty gallery. This was omitted media, not a failed Shopify image upload. Purchase publication was not gated on content completeness. Exact product imagery remains an unfinished catalog requirement in P283. The original catalog record documents the source-only content gaps. [2]
 
-Focused UK manufacturer checks found no exact PXD2 stack product image for either SKU. The shroud and two 90 kg multi-rack stacks were rejected as different products. At the user's request, an image request was sent to Jenn Dalgleish and Mark Carragher, copying Lou Lentine and John Santo. It requests original stack-only images and confirmation of which images apply to each kg/lb SKU. The sent receipt is retained privately; no reply monitor was enabled.
+Focused UK manufacturer checks found no exact PXD2 stack product image for either SKU. The shroud and two 90 kg multi-rack stacks were rejected as different products. At the user's request, an image request was sent to Jenn Dalgleish and Mark Carragher, copying Lou Lentine and John Santo. It requests original stack-only images and confirmation of which images apply to each kg/lb SKU. The user subsequently approved a seven-day reply monitor, now enabled through December 17 at 01:14:48 UTC. It summarizes replies only, with no automatic replies or follow-ups. The sent receipt is retained privately.
 
 ## Remaining shipping work
 
@@ -59,9 +59,11 @@ The request has four parts:
 3. In both forms, change segment values to `Education (K-12)`, `Higher Education (Colleges)` and `YMCA & Non-profit`. Add `Other`; retain all remaining values.
 4. Add the HubSpot loader for portal `48922039` once before the theme's closing body tag. Keep Formspree as the existing submission route. Lou will enable non-HubSpot form collection and asks for a note when live, followed by one capture test per form.
 
-The current Contact-page HTML confirms all four requested changes remain pending. Its top email is still `cs@echelonfit.com`. Both Support error branches still use that inbox. Both required segment dropdowns retain the old values and omit Other. No HubSpot loader appears in the fetched page HTML. ContactSupportForm still posts to Formspree `mdenkadn`; ContactSalesForm posts to `xdaqyvop`. No form was submitted. [4]
+The live Contact-page top email is still `cs@echelonfit.com`. Both Support error branches still use that inbox. Both required segment dropdowns retain the old values and omit Other. No HubSpot loader appears in the fetched page HTML. ContactSupportForm still posts to Formspree `mdenkadn`; ContactSalesForm posts to `xdaqyvop`. These verify the requested frontend differences, not absent HubSpot integration. No form was submitted. [4]
 
-The website script alone will not verify HubSpot capture. After approved implementation, confirm Lou's collection setting and test both forms end to end without replacing their existing Formspree destinations.
+Correction after the user's clarification: direct read-only My Browser inspection confirmed existing enabled native HubSpot actions on both forms. Both have Overwrite Contact enabled. Sales uses Lead Status New and lifecycle Lead; Support uses Lead Status New and lifecycle Customer. These actions create/update Contacts through Formspree. Frontend error-copy addresses are separate from backend notification recipients. Adding a storefront loader is not a prerequisite for this existing server-side contact route. No second collection route was added. [5] [6]
+
+HubSpot portal `48922039` currently lists Starter Customer Platform in Account and Billing. Its documented Workflows link redirects to an upgrade lock, rather than the workflow inventory or Deleted view. Gmail documents a Sales Hub Professional trial that had expired by September 16, not a verified paid Enterprise cancellation. HubSpot's official paid-downgrade policy switches workflows off and removes access when all qualifying plans are removed, then deletes them after 90 days. The exact expiry/deletion state needs provider confirmation; no workflow was restored or recreated. See the [routing investigation](../2026-12-10-formspree-hubspot-routing/README.md). [7] [8] [9]
 
 ## References
 
@@ -69,3 +71,8 @@ The website script alone will not verify HubSpot capture. After approved impleme
 [2]: https://github.com/NikoCartin/primal-strength-us-shopify/blob/main/docs/workstreams/2026-11-30-full-pdf-catalog/README.md "Authorized full-PDF purchase catalog and recorded content gaps"
 [3]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a25d655f40e1948 "John Santo's latest Contact page request, forwarding Lou's requirements"
 [4]: https://us.primalstrength.com/pages/contact "Primal US Contact page checked December 10, 2026 at 01:17 UTC"
+[5]: https://formspree.io/forms/xdaqyvop/workflow "Primal sales native HubSpot action, verified in My Browser"
+[6]: https://formspree.io/forms/mdenkadn/workflow "Primal support native HubSpot action, verified in My Browser"
+[7]: https://app.hubspot.com/account-and-billing/48922039/overview "HubSpot portal 48922039 current Starter product list"
+[8]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a0ab4dd07029471 "HubSpot September 16 email confirming Sales Hub trial expiry"
+[9]: https://knowledge.hubspot.com/account-management/downgrade-a-paid-subscription "Official HubSpot paid-downgrade workflow effects"

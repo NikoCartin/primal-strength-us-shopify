@@ -1,14 +1,20 @@
 # Changelog
 
+## December 9, 2026 local / December 10 UTC: existing Formspree route and HubSpot plan lock
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Corrected the earlier implication that a missing storefront HubSpot loader meant Primal submissions had no HubSpot route. Direct read-only My Browser inspection verified enabled native HubSpot contact actions on both Contact forms. Recovered Nico's August 31 workflow creation email and October 13 contact-owner routing explanation. Current HubSpot Account and Billing lists Starter Customer Platform; Workflows redirects to an upgrade lock. Gmail identifies an expired Sales Hub Professional trial, not a verified paid Enterprise cancellation. Workflow deletion and recovery eligibility require provider confirmation. No integration, owner, subscription, storefront or email change was made. See the [routing logic and current access findings](workstreams/2026-12-10-formspree-hubspot-routing/README.md).
+
 ## December 9, 2026 local / December 10 UTC: checkout shipping tests and PXD2 variant follow-up
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
 
 Completed four sequential shipping-rate checks on main theme `142304510051`. The original cart offered selectable LTL options; the small item offered parcel rates. USPR0151 alone offered Free Shipping without a membership, while the mixed heavy/parcel cart offered only $18.41. Heavy and mixed acceptance remain failed. No SKU-specific free-shipping approval was established and no rate or profile was changed.
 
-Verified both PSPR0151 and USPR0151 separately against supplier and December 8 applied records. At user request, filled the established variant Dimension and LTL/SP routing fields, using `direct_pallet` and `as_is`, while preserving positive native gross weights. Separate readback passed. No post-correction rate pass is claimed. Confirmed the November 30 source-only import intentionally omitted unverified images and published the product under the expanded purchase authorization. Requested exact variant images from Jenn and Mark, copying Lou and John, as authorized. Original cart restored, including order and private attributes; no payment, order or financing submission.
+Verified both PSPR0151 and USPR0151 separately against supplier and December 8 applied records. At user request, filled the established variant Dimension and LTL/SP routing fields, using `direct_pallet` and `as_is`, while preserving positive native gross weights. Separate readback passed. No post-correction rate pass is claimed. Confirmed the November 30 source-only import intentionally omitted unverified images and published the product under the expanded purchase authorization. Requested exact variant images from Jenn and Mark, copying Lou and John, as authorized. A subsequently authorized seven-day reply monitor is enabled, summaries only. Original cart restored, including order and private attributes; no payment, order or financing submission.
 
-Read John's latest forwarded Contact-page request and verified the live top email, Support error addresses, segment values and HubSpot loader are still awaiting the requested changes. This was a read-only check, not deployment. See the [verification record and pending Contact-page requirements](workstreams/2026-12-09-shipping-checkout-verification/README.md). P98 and P283 remain In progress.
+Read John's latest forwarded Contact-page request and verified frontend differences in the top email, Support error addresses, segment values and requested HubSpot loader. Existing native Formspree contact integration is enabled and separate from that loader request. This was a read-only check, not deployment. See the [verification record and pending Contact-page requirements](workstreams/2026-12-09-shipping-checkout-verification/README.md). P98 and P283 remain In progress.
 
 ## December 9, 2026: gym-planning restoration and inquiry-form repair
 

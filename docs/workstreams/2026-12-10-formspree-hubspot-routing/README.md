@@ -1,0 +1,80 @@
+# Primal Formspree routing and HubSpot workflow access
+
+**Checked:** December 9, 2026 local / December 10 UTC. **Owner:** Nicolas Cartin Reyes, Lead Dev. **Status:** In progress, HubSpot workflow access locked.
+
+Nico's emails explicitly explain the original workflow: Primal submissions pass through Formspree, create or update HubSpot Contacts, then receive market-segment-based owner assignment. HubSpot currently locks the Workflows tool behind an upgrade screen. Account and Billing lists Starter Customer Platform. Permanent deletion of the original workflow has not been verified. [1] [2] [3] [4]
+
+## Emails explaining the workflow
+
+The July 24 planning email separates Formspree's per-form OAuth contact integration from HubSpot's property-triggered routing workflows. On August 31, Nico wrote that submissions would be routed to the appropriate individual by market segment. He explicitly stated that he created the workflow that day. [5] [1]
+
+On October 13, Nico confirmed that Primal and commercial submissions are added as HubSpot Contacts and routed to owners. He clarified that the integration does not create separate Lead records. The December 4 evening reply says the existing routing remained configured and unchanged, while distinguishing a forwarded Shopify notification from a verified Formspree submission. [2] [6]
+
+The recovered design is:
+
+1. The website collects required inquiry information and a market segment.
+2. Formspree receives the submission and creates or updates a HubSpot Contact through its native action.
+3. A HubSpot workflow uses a submitted property to assign the contact owner.
+4. Formspree sends email notifications separately from CRM ownership.
+
+The emails recover the design, but not the original HubSpot workflow ID, exact enrollment filters, internal property mapping, individual-owner branch actions or re-enrollment settings. Those require the retained workflow configuration or provider recovery.
+
+## Approved ownership basis
+
+Logan's North America ownership chart was the stated basis for both Primal and Echelon categories. Lou's September 2 instruction was to follow Logan. The chart assigns channels to owner pairs; it does not choose one HubSpot owner within each pair. [7] [8]
+
+Commercial Dealer belongs to Logan Lentine and Joshua Voss. Its categories are Multifamily, Education, Corporate Wellness, Recreation, Local Government and Sports Performance. Commercial Direct belongs to John Sweeney and Lauren Foundos. Its categories are Fitness, Hospitality, YMCA & Non-Profit, Enterprise Fitness, Higher Education, Healthcare, Enterprise Corporate Wellness, Clubs, Federal Government and Sports. International was explicitly separate. [7]
+
+November correspondence also requested Home inquiries for Randy. The accompanying diagram explains two Formspree notification paths: all submissions reach the main commercial mailbox, with additional segment-specific personal alerts. That diagram covers Echelon Commercial form `mkoaqjny`, not Primal's Contact form. Shared-mailbox membership was not supposed to be removed. [9] [10]
+
+## Current Primal Formspree configuration
+
+Direct read-only My Browser inspection verified both native HubSpot actions enabled, with Overwrite Contact on. Primal sales form `xdaqyvop`, named PRIMAL STORE, uses Lead Status New and lifecycle Lead. Contact Support form `mdenkadn` uses Lead Status New and lifecycle Customer. Sales email notifications go to the commercial mailbox; Support's backend recipient is `rgarrison@echelonfit.com`. These settings were not changed. No new submission or end-to-end receipt test was performed. [11] [12]
+
+Primal sales still has six saved email rules against `market_segment`. Their literal conditions and keyword values were inspected on December 10 at approximately 01:33 UTC: [13]
+
+- `aramsbott@echelonfit.com`: field contains `International`.
+- `jsweeney@echelonfit.com`: field does not contain `Multifamily, education, corporate wellness, recreation, local government, international, sports performance, home`.
+- `jvoss@echelonfit.com`: field contains `Multifamily, education, corporate wellness, recreation, local government, sports performance`.
+- `lfoundos@echelonfit.com`: field does not contain the same keyword string used for John Sweeney.
+- `loganlentine@echelonfit.com`: field contains the same keyword string used for Joshua Voss.
+- `rgarrison@echelonfit.com`: field contains `Home`.
+
+These are email rules, not HubSpot owner actions. The comma-separated keyword strings are recorded literally; no live matching test was run. They should be checked before changing dropdown values or treating the chart as an executable rule map.
+
+## Starter plan and expired Professional trial
+
+Account and Billing currently lists Starter Customer Platform, with Starter core seats. The documented Workflows link redirects to `workflows-locked-nav-item` and requests Sales Hub Professional. The workflow inventory, historical actions and Deleted view are inaccessible through that route. [3] [4]
+
+HubSpot's Dan Sally described the account's Sales Hub Pro trial on September 3. His September 16 email says the Sales Hub trial had expired. This documents a Professional trial expiration, not cancellation of a paid Enterprise subscription. The exact expiration date and subsequent entitlement history remain unknown. [14]
+
+HubSpot's official paid-downgrade policy says that removing all Professional and Enterprise subscriptions switches workflows off and removes access. It says those workflows are deleted after 90 days. The exact application of this policy to the expired trial needs HubSpot confirmation. The current lock verifies the entitlement blocker, not permanent deletion. [15]
+
+Enterprise is not universally required. HubSpot lists Professional and Enterprise subscriptions for the Workflows tool. Its round-robin owner action is included in Sales Hub or Service Hub Professional and Enterprise. The original workflow's exact actions must be recovered before choosing a plan. [16] [17]
+
+## Immediate decision boundary
+
+HubSpot's account administrator or support needs to confirm the original workflow's retained/deleted status, entitlement-loss date and recovery eligibility for portal `48922039`. No subscription purchase, trial activation, workflow restoration or replacement was performed.
+
+The missing storefront tracking loader does not explain the absence of the existing server-side contact integration. Adding non-HubSpot collection would not restore the locked owner-assignment workflow. The requested frontend email and segment differences remain pending separately. No second collection route, form submission, owner change or outgoing email was made. The earlier documentation implication that Primal lacked a HubSpot route has been corrected. [11] [12] [18]
+
+## References
+
+[1]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a0595700922d6e0 "Nico August 31 confirmation of market-segment workflow creation"
+[2]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a13565b25981b39 "Nico October 13 explanation of Contacts, owners and separate Lead records"
+[3]: https://app.hubspot.com/account-and-billing/48922039/overview "Current HubSpot Starter Customer Platform subscription, read-only inspection"
+[4]: https://app.hubspot.com/pricing/48922039/upgrade/locked-nav-item?upgradeSource=workflows-locked-nav-item "Authenticated HubSpot workflow entitlement lock"
+[5]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/19f949fa50655994 "Nico July 24 native Formspree contact action and property-triggered HubSpot routing plan"
+[6]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a243ae266f60978 "Nico December 4 evening existing routing and fallback alignment clarification"
+[7]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a05db6eaeae7b61 "Logan North America market ownership chart and Primal category basis"
+[8]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a06229409c974b1 "Lou September 2 instruction to follow Logan"
+[9]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a1b13ba004b3f29 "Nico November 6 diagram separating shared mailbox and personal alerts"
+[10]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a1b1238a88f2cbe "John Santo shared mailbox retention and category routing clarification"
+[11]: https://formspree.io/forms/xdaqyvop/workflow "Existing Primal sales native HubSpot action"
+[12]: https://formspree.io/forms/mdenkadn/workflow "Existing Primal support native HubSpot action"
+[13]: https://formspree.io/forms/xdaqyvop/rules "Current saved Primal sales email rules"
+[14]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a0ab4dd07029471 "HubSpot September 16 Sales Hub trial expiration email, quoting September 3 Pro trial"
+[15]: https://knowledge.hubspot.com/account-management/downgrade-a-paid-subscription "Official HubSpot workflow effects after paid subscription downgrade"
+[16]: https://knowledge.hubspot.com/workflows/delete-and-restore-workflows "HubSpot Professional and Enterprise workflow access and restoration requirements"
+[17]: https://knowledge.hubspot.com/workflows/choose-your-workflow-actions "HubSpot record editing and owner rotation workflow actions"
+[18]: https://us.primalstrength.com/pages/contact "Primal Contact page frontend checked December 10 at 01:17 UTC"
