@@ -56,7 +56,9 @@ Enterprise is not universally required. HubSpot lists Professional and Enterpris
 
 HubSpot's account administrator or support needs to confirm the original workflow's retained/deleted status, entitlement-loss date and recovery eligibility for portal `48922039`. No subscription purchase, trial activation, workflow restoration or replacement was performed.
 
-The missing storefront tracking loader does not explain the absence of the existing server-side contact integration. Adding non-HubSpot collection would not restore the locked owner-assignment workflow. The requested frontend email and segment differences remain pending separately. No second collection route, form submission, owner change or outgoing email was made. The earlier documentation implication that Primal lacked a HubSpot route has been corrected. [11] [12] [18]
+At the user's subsequent direction, a reply was sent directly to Lou and John in John's forwarded Contact-page thread on December 10 at approximately 01:41 UTC. It asks them to confirm whether to proceed with HubSpot Enterprise before restoring owner-assignment routing. Enterprise approval is now the pending business decision; no alternate plan or replacement was selected. The reply explains the existing native Formspree contact route, current Starter workflow lock and unconfirmed deletion status. It proposes recovery checks, exact routing recovery and both-form testing after their decision. [19]
+
+The missing storefront tracking loader does not explain the absence of the existing server-side contact integration. Adding non-HubSpot collection would not restore the locked owner-assignment workflow. The requested frontend email and segment differences remain pending separately. No second collection route, form submission or owner change was made. The only outgoing email in this investigation was the subsequently authorized Enterprise confirmation request above. The earlier documentation implication that Primal lacked a HubSpot route has been corrected. [11] [12] [18]
 
 ## References
 
@@ -78,3 +80,4 @@ The missing storefront tracking loader does not explain the absence of the exist
 [16]: https://knowledge.hubspot.com/workflows/delete-and-restore-workflows "HubSpot Professional and Enterprise workflow access and restoration requirements"
 [17]: https://knowledge.hubspot.com/workflows/choose-your-workflow-actions "HubSpot record editing and owner rotation workflow actions"
 [18]: https://us.primalstrength.com/pages/contact "Primal Contact page frontend checked December 10 at 01:17 UTC"
+[19]: https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a25d9cd49ddaf60 "Authorized reply sent to Lou and John requesting Enterprise confirmation"
