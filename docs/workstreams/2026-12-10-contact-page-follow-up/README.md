@@ -28,7 +28,9 @@ A fresh live template was pulled immediately before release. The guarded merge c
 
 Fresh live readback matched the merged release byte-for-byte. Independent source review found exactly the three allowlisted setting changes, matching the reviewed preview, and passed inline JavaScript syntax checks. Live desktop 1280 px and mobile 390 px acceptance passed for both forms, including the top email, dropdown payloads, required validation, preserved endpoints, both error paths, retry and mocked success. Live QA used another 24 intercepted requests and zero real submissions. [Live acceptance evidence](contact-live-qa.json) and [independent release review](live-independent-source-review.json) are saved with this record.
 
-The authorized concise follow-up was sent directly to Lou and John in the existing Contact-page thread at 01:55 UTC. It linked the live page, listed the three completed frontend corrections, distinguished frontend tests from actual backend delivery, and asked them to confirm Enterprise before owner-workflow restoration. Gmail message `1a25da9522c8c078`, thread `1a25d655f40e1948`. [Sent follow-up](https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a25da9522c8c078). Reply watching is off; no automatic follow-ups are configured for this thread.
+The authorized concise follow-up was sent directly to Lou and John in the existing Contact-page thread at 01:55 UTC. It linked the live page, listed the three completed frontend corrections, distinguished frontend tests from actual backend delivery, and asked them to confirm Enterprise before owner-workflow restoration. Gmail message `1a25da9522c8c078`, thread `1a25d655f40e1948`. [Sent follow-up](https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a25da9522c8c078).
+
+At subsequent user approval, a seven-day reply watch was enabled on this exact thread at 02:02 UTC. It summarizes replies in the current task and does not send emails or follow-ups. Trigger `oLWaVrMJpSnLfut3ZyjBzz` expires December 17 at 01:55:07 UTC. No store or routing changes are authorized by the watch itself.
 
 ## Routing and deployment boundaries
 
