@@ -1,5 +1,13 @@
 # Changelog
 
+## December 10, 2026: Primal address handoff and sales Lead workflow requirements
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Verified Echelon Fit US's configured Shopify address through an explicitly scoped read-only query and sent it directly to Jenn in the existing Shopify-access thread, Gmail message `1a2604a19efe4f6a`. No store settings were changed. P342 records the pending address confirmation and app retests. The [sanitized handoff record](workstreams/2026-12-10-store-address-handoff/README.md) excludes the street address and private Shopify response.
+
+Checked official HubSpot/Formspree documentation after the latest request to create actual sales Lead records by Market Segment. Sales Hub Professional supports Create record → Lead with a primary Contact association; Enterprise is not uniquely required. One Sales Professional seat can cover the sole administrator, but each Sales Workspace user needs their own Sales seat. Core-seat users can manage Leads through the CRM index with appropriate permissions. Fixed assignment differs from the per-recipient paid-seat rotation action. P341 remains In progress; no plan, seat, Lead, owner or workflow change was made. See the [sourced seat guidance](workstreams/2026-12-10-formspree-hubspot-routing/SEAT_REQUIREMENTS.md) and [copy-ready Breeze context](workstreams/2026-12-10-formspree-hubspot-routing/BREEZE_REPLY.md).
+
 ## December 9, 2026 local / December 10 UTC: Contact-page fixes live
 
 **Author:** Nicolas Cartin Reyes, Lead Dev

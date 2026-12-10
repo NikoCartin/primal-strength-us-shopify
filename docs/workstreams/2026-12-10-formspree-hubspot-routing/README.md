@@ -52,6 +52,10 @@ HubSpot's official paid-downgrade policy says that removing all Professional and
 
 Enterprise is not universally required. HubSpot lists Professional and Enterprise subscriptions for the Workflows tool. Its round-robin owner action is included in Sales Hub or Service Hub Professional and Enterprise. The original workflow's exact actions must be recovered before choosing a plan. [16] [17]
 
+The December 10 [seat-requirements verification](SEAT_REQUIREMENTS.md) separates capture, fixed-owner assignment and native rotation. Fixed Contact ownership does not require a paid Sales seat for every recipient; native workflow branching still requires a qualifying Professional or Enterprise subscription. Native rotation requires an eligible paid Sales or Service seat for each recipient. No plan or seat change was made. The [copy-ready workflow context](BREEZE_REPLY.md) preserves the recovered owner pairs without inventing individual assignments.
+
+The latest request extends the historical Contact-only workflow to create associated sales Lead records and asks whether one Sales Professional seat for Nico is enough. Native Lead creation requires Sales Hub Professional or Enterprise and uses Create record in a Contact-based workflow. One Sales Professional seat can cover the sole administrator; it does not grant Sales Workspace access to other reps. Core users can manage Leads through the CRM index with appropriate permissions. The linked seat note includes current published starting terms and the separate account-specific cost question. No Lead creation, object activation, purchase or routing change was performed.
+
 ## Immediate decision boundary
 
 HubSpot's account administrator or support needs to confirm the original workflow's retained/deleted status, entitlement-loss date and recovery eligibility for portal `48922039`. No subscription purchase, trial activation, workflow restoration or replacement was performed.
