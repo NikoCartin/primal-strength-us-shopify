@@ -1,28 +1,28 @@
 # HubSpot seats for Primal sales Lead routing
 
-**Updated:** December 14, 2026. **Author:** Nicolas Cartin Reyes, Lead Dev. **Status:** Nico reported that John Santo approved one Sales Hub Professional seat for Nico at the displayed USD90/month. Full checkout approval remains pending. Nico requires the existing Core-seat structure to be retained and requested an approval overview for John and Lou. Field mapping, Lead workflow implementation and acceptance tests remain pending. No purchase or access change was made.
+**Updated:** December 14, 2026. **Author:** Lead Dev. **Status:** One Sales Hub Professional seat at the displayed USD90/month remains the public one-seat scope. Full checkout approval remains pending. Existing access is preserved pending a private review of all current seats, including whether any people can be removed or moved to View-only to lower the bill. Field mapping, Lead workflow implementation and acceptance tests remain pending. No purchase or access change was made.
 
 One Sales Hub Professional seat can cover Nico as the sole workflow administrator for fixed market-segment routing and creation of associated Lead records. It does not grant Sales Workspace access to the rest of the sales team. The subscription must actually include Sales Hub Professional; a Starter Core seat or a free Developer seat is not equivalent. [1] [2] [3] [4]
 
 ## HubSpot support confirmation, December 14
 
-Nico reported that the team just met with Dan from HubSpot support. Dan confirmed one Professional seat is enough to create the intended workflows. Support also confirmed that matching HubSpot properties to fields on the Primal and Echelon commercial forms will allow HubSpot to create Leads carrying that information. The seat-count concern is closed on this basis. This records Nico's direct report; the support transcript or ticket was not independently retrieved in this task.
+The team reported a meeting with HubSpot support. Support confirmed one Professional seat is enough to create the intended workflows. Support also confirmed that matching HubSpot properties to fields on the Primal and Echelon commercial forms will allow HubSpot to create Leads carrying that information. The seat-count concern is closed on this basis. This records Nico's direct report; the support transcript or ticket was not independently retrieved in this task.
 
 The remaining implementation is to agree the property keys, types and segment options; map the form fields; and configure Contact-based workflow enrollment, associated Lead creation and the approved fixed owner. Product, Quantity and Company / Gym Name must survive the full route, with inquiry context retained on repeat submissions. Matching properties does not replace the workflow action that creates the separate Lead record.
 
 The December 10 controlled Primal tests already verified four Contact receipts and the tested email routes. They reproduced downstream quote-field mapping gaps, Offline attribution and a Contact Sales rapid-submit gap. See the [test record](../2026-12-10-form-delivery-tests/README.md). Separate Lead creation and automated ownership remain unaccepted until tested. Echelon's current forms and properties have not been changed or newly audited in this update.
 
-Nico subsequently requested a follow-up to Lou and John Santo asking them to approve one Professional seat at USD90/month. The approval request was sent at 16:36 UTC, and Nico later reported John's approval. The actual account total and existing Core-seat treatment remain separate from the confirmed seat count. No subscription purchase, activation, CRM or storefront change was performed. This supersedes the earlier pending-approval wording below while preserving that dated checkpoint.
+A follow-up approval request for one Professional seat at USD90/month was sent on December 14, and approval was subsequently reported. The actual account total and existing Core-seat treatment remain separate from the confirmed seat count. No subscription purchase, activation, CRM or storefront change was performed. This supersedes the earlier pending-approval wording below while preserving that dated checkpoint.
 
 ## Latest account and approval checkpoint, December 14
 
-Nico directly reported that John Santo approved buying one Sales Hub Professional seat for Nico at the displayed USD90/month. The approval was reported by Nico; an approval email was not independently retrieved. Dan and HubSpot support had already confirmed that one Professional seat enables the intended fixed-owner, Contact-based associated sales Lead workflow. Property mapping and testing remain pending.
+A one-seat Sales Hub Professional scope at the displayed USD90/month was reported as approved; the approval email was not independently retrieved. Dan and HubSpot support had already confirmed that one Professional seat enables the intended fixed-owner, Contact-based associated sales Lead workflow. Property mapping and testing remain pending.
 
-Authenticated inspection still shows the existing Starter subscription. The final Professional checkout includes an upgrade of existing Core seats and required one-time onboarding, beyond the approved single Sales seat. Nico confirmed the existing Core seats are required to maintain current access and operating structure. Reducing that count is not the requested option.
+Authenticated inspection still shows the existing Starter subscription. The final Professional checkout includes an upgrade of existing Core seats and required one-time onboarding, beyond the approved single Sales seat. Existing access should be preserved pending a private review of all current seats. The review asks whether any people can be removed or moved to View-only to lower the bill, so no permanent seat-count assumption is made.
 
-At Nico's latest direction, an approval-ready overview was prepared for John and Lou with the final amount due, annual subscription, onboarding, proration and commitment terms. The detailed invoice and approval file remain outside this public repository. The overview was not emailed. This supersedes the earlier recommendation to request a revised provider quote.
+At the latest direction, a private approval overview was prepared for the approvers. It includes all current seats for review and asks whether any people can be removed or moved to View-only to lower the bill. Detailed invoice and approval materials remain outside this public repository. The overview was not emailed. This supersedes the earlier recommendation to request a revised provider quote.
 
-Approval for the complete checkout is still required before purchase. No purchase, subscription or quantity change, user removal, seat assignment, payment method change, workflow or CRM/store change was made. P341 remains In progress. Sources: Nico's direct December 14 messages and authenticated account/checkout inspection.
+Approval for the complete checkout is still required before purchase. No purchase, subscription or quantity change, user removal, seat assignment, payment method change, workflow or CRM/store change was made. P341 remains In progress. Sources: December 14 direction and authenticated account/checkout inspection.
 
 ## Requested workflow
 
@@ -74,6 +74,6 @@ The [copy-ready Breeze explanation](BREEZE_REPLY.md) includes the new Lead requi
 
 ## Approval request sent, December 14 at 16:36 UTC
 
-The user-confirmed follow-up was sent to Lou Lentine and John Santo in the existing Primal forms thread, message `1a275696436729ba`. It requests approval to add one Sales Hub Professional seat for Nico at the account-displayed USD90/month, explains the completed meeting with Dan and the intended field-mapping, fixed-owner and associated Lead workflow. It asks for the final account charges to be confirmed before activation. No personal GitHub links or mentions, attachments or additional recipients were included. Nico later reported John's approval. No subscription purchase, activation or workflow change was made. The earlier pending-approval statement is historical and superseded.
+A follow-up approval request was sent on December 14 for the public one-seat scope at the account-displayed USD90/month, with final charges to be confirmed before activation. No subscription purchase, activation or workflow change was made. The earlier pending-approval statement is historical and superseded.
 
-[Sent approval request](https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a275696436729ba). This supersedes the earlier unsent-communication checkpoint above.
+The private approval communication and detailed account materials are intentionally not linked from this public record. This supersedes the earlier unsent-communication checkpoint above.
