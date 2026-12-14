@@ -1,8 +1,18 @@
 # HubSpot seats for Primal sales Lead routing
 
-**Verified:** December 10, 2026. **Author:** Nicolas Cartin Reyes, Lead Dev. **Status:** Requirements verified; no plan, seat, integration or owner changes made.
+**Updated:** December 14, 2026. **Author:** Nicolas Cartin Reyes, Lead Dev. **Status:** One Professional seat requirement confirmed by HubSpot support, as reported by Nico; field mapping and Lead workflow implementation remain pending. No plan, seat, integration or owner changes made by this task.
 
 One Sales Hub Professional seat can cover Nico as the sole workflow administrator for fixed market-segment routing and creation of associated Lead records. It does not grant Sales Workspace access to the rest of the sales team. The subscription must actually include Sales Hub Professional; a Starter Core seat or a free Developer seat is not equivalent. [1] [2] [3] [4]
+
+## HubSpot support confirmation, December 14
+
+Nico reported that the team just met with Dan from HubSpot support. Dan confirmed one Professional seat is enough to create the intended workflows. Support also confirmed that matching HubSpot properties to fields on the Primal and Echelon commercial forms will allow HubSpot to create Leads carrying that information. The seat-count concern is closed on this basis. This records Nico's direct report; the support transcript or ticket was not independently retrieved in this task.
+
+The remaining implementation is to agree the property keys, types and segment options; map the form fields; and configure Contact-based workflow enrollment, associated Lead creation and the approved fixed owner. Product, Quantity and Company / Gym Name must survive the full route, with inquiry context retained on repeat submissions. Matching properties does not replace the workflow action that creates the separate Lead record.
+
+The December 10 controlled Primal tests already verified four Contact receipts and the tested email routes. They reproduced downstream quote-field mapping gaps, Offline attribution and a Contact Sales rapid-submit gap. See the [test record](../2026-12-10-form-delivery-tests/README.md). Separate Lead creation and automated ownership remain unaccepted until tested. Echelon's current forms and properties have not been changed or newly audited in this update.
+
+Nico subsequently requested a follow-up to Lou and John Santo asking them to approve one Professional seat at USD90/month. The approval request is being prepared; it has not been sent at this documentation checkpoint. The actual account total and existing Core-seat treatment remain separate from the confirmed seat count. No subscription purchase, activation, CRM or storefront change was performed.
 
 ## Requested workflow
 
@@ -32,7 +42,7 @@ Enterprise is not technically required for this fixed Lead-creation design. Sale
 
 ## Formspree capture and ownership through APIs
 
-Formspree's native HubSpot plugin creates or updates Contacts and requires Formspree Professional or Business. Those plan names do not mean HubSpot Professional is required for Contact capture. The existing enabled integration is already documented in the [routing investigation](README.md); actual post-release receipt and email delivery remain pending controlled testing. [5]
+Formspree's native HubSpot plugin creates or updates Contacts and requires Formspree Professional or Business. Those plan names do not mean HubSpot Professional is required for Contact capture. The existing enabled integration is documented in the [routing investigation](README.md). Four post-release Primal Contact receipts and the tested email delivery routes were verified on December 10; automatic ownership and separate Lead creation remain pending acceptance. [5]
 
 HubSpot's Owners API returns owner IDs that integrations can use for CRM ownership updates. A server-side Contact-routing integration can avoid the native rotation action. This Contact-ownership alternative does not establish that the separately licensed Lead object is available on Starter, and it is not the workflow-based Lead solution now requested. [7] [11]
 
