@@ -1,5 +1,15 @@
 # Changelog
 
+## December 14, 2026: one-seat approval reported and full checkout overview prepared
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Nico directly reported that John Santo approved buying one Sales Hub Professional seat for Nico at the displayed USD90/month. The approval was reported by Nico, and an approval email was not independently retrieved. Dan and HubSpot support had already confirmed that one Professional seat enables the intended fixed-owner, Contact-based associated sales Lead workflow. Property mapping, workflow implementation and acceptance tests remain pending. P341 remains In progress.
+
+Authenticated account inspection still shows Starter Customer Platform. The final Professional checkout also upgrades existing Core seats and includes required onboarding. Nico confirmed those Core seats must remain to preserve the existing operating structure. At his latest direction, prepared a final checkout overview for John and Lou to approve the complete account-specific cost. It covers annual billing, amount due, onboarding, proration and commitment terms. The detailed invoice and approval file remain outside this public repository.
+
+Full checkout approval remains pending. The overview has not been emailed, and no purchase, subscription or quantity change, user removal, seat assignment, payment method change, workflow, CRM or store change was made. The December 14 approval-request email was sent at 16:36 UTC to Lou Lentine and John Santo, message `1a275696436729ba`; no email was sent during this purchase turn. The latest overview request supersedes the earlier recommendation to seek a revised provider quote. See the [current routing record](workstreams/2026-12-10-formspree-hubspot-routing/README.md) and [seat requirements](workstreams/2026-12-10-formspree-hubspot-routing/SEAT_REQUIREMENTS.md).
+
 ## December 14, 2026: Dan confirms one Professional seat for the intended workflow
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
