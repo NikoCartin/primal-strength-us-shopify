@@ -1,32 +1,14 @@
 # Changelog
 
-## December 14, 2026: HubSpot purchase hold and sanitized approval checkpoint
+## December 14, 2026: HubSpot purchase hold and sanitized configuration checkpoint
 
-Saved and independently verified the existing rich-text Gmail draft revision for John and Lou only; it remains unsent. The recommendation is to hold purchase and obtain the lowest-cost HubSpot configuration that preserves required access, with clarification of existing Core repricing, Core-to-Sales substitution, minimum and seat-reduction timing, onboarding waiver, itemized proration, and renewal amount/date. Full roster and visual formatting remain private. No purchase, access, CRM or storefront change was made.
+The confirmed follow-up was sent to the HubSpot support contact only. The request is to hold purchase and obtain the lowest-cost itemized configuration that preserves existing access, including account-wide Core repricing, possible Core-to-Sales substitution, minimum seat count and reduction timing, workflow publishing and Core recipient Lead/Contact permissions, onboarding waiver or mandatory scope, itemized proration due now, exact existing commitment and renewal amount/date, discounts, and decision deadlines. No broader upgrade was approved, and no purchase, subscription, seat, access, payment, workflow, CRM or storefront change was made.
 
-## December 14, 2026: visual approval draft prepared
-
-**Author:** Lead Dev
-
-Saved a visual approval email as an unsent Gmail draft for the two approvers, using cost callouts, a checkout breakdown, a current-seat review and a decision request. Full checkout approval remains pending. P341 remains In progress, and no purchase, seat, user, access, subscription, payment, workflow, CRM or store change was made. The historical previously-sent scope email remains separate and unchanged.
-
-## December 14, 2026: one-seat scope and current-seat review prepared
+## December 14, 2026: HubSpot support workflow confirmation and purchase hold
 
 **Author:** Lead Dev
 
-The public scope remains one Sales Hub Professional seat at the displayed USD90/month. HubSpot support was reported to have confirmed that one Professional seat enables the intended fixed-owner, Contact-based associated sales Lead workflow. Property mapping, workflow implementation and acceptance tests remain pending. P341 remains In progress.
-
-Authenticated account inspection still shows Starter Customer Platform. The final Professional checkout may also affect existing Core seats and include required onboarding. A private approval overview includes all current seats for review and asks whether any people can be removed or moved to View-only to lower the bill. Existing access is preserved pending that decision. Detailed invoice and approval materials remain outside this public repository.
-
-Full checkout approval remains pending. The private overview has not been emailed, and no purchase, subscription or quantity change, user removal, seat assignment, payment method change, workflow, CRM or store change was made. The latest current-seat review supersedes the earlier assumption that the existing Core-seat count must remain unchanged and the earlier recommendation to seek a revised provider quote. See the [current routing record](workstreams/2026-12-10-formspree-hubspot-routing/README.md) and [seat requirements](workstreams/2026-12-10-formspree-hubspot-routing/SEAT_REQUIREMENTS.md).
-
-## December 14, 2026: Dan confirms one Professional seat for the intended workflow
-
-**Author:** Nicolas Cartin Reyes, Lead Dev
-
-Nico reports the team met with Dan from HubSpot support, who confirmed one Professional seat can create the intended workflows. Matching HubSpot properties to the Primal and Echelon commercial-form fields will carry that information into the requested Leads. The seat-count concern is closed. P341 remains In progress for property mapping, approved fixed owners, associated Lead creation, tracking and acceptance tests. The prior four Primal Contact receipts remain verified; no new Echelon audit or live configuration change was performed.
-
-At Nico's direction and Gmail confirmation, sent the follow-up to Lou and John Santo at 16:36 UTC requesting approval for one Professional seat at the account-displayed USD90/month, message `1a275696436729ba`. The email explains Dan's confirmation and the intended fixed-owner, associated Lead workflow. Final account charges and Lou/John approval remain pending; no subscription purchase or activation was performed. Personal GitHub links and mentions were excluded. See the [updated requirements](workstreams/2026-12-10-formspree-hubspot-routing/SEAT_REQUIREMENTS.md).
+HubSpot support confirmed that one Professional seat is enough for the intended fixed-owner, Contact-based associated sales Lead workflow. The confirmed follow-up was sent to the HubSpot support contact only. The requested next step is an account-specific, lowest-cost itemized configuration that preserves access and identifies Core repricing, Core-to-Sales substitution, minimum seats and reduction timing, workflow publishing and Core recipient Lead/Contact permissions, onboarding waiver or mandatory scope, proration due now, existing commitment and renewal terms, discounts, and decision deadlines. No broader upgrade was approved, and no purchase, subscription, seat, access, payment, workflow, CRM or storefront change was made. P341 remains In progress.
 
 ## December 10, 2026: controlled form receipt tests before HubSpot cost reply
 
@@ -40,7 +22,7 @@ Reproduced the Product Quote company-mapping gap; Product and Quantity have no d
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
 
-Verified Echelon Fit US's configured Shopify address through an explicitly scoped read-only query and sent it directly to Jenn in the existing Shopify-access thread, Gmail message `1a2604a19efe4f6a`. No store settings were changed. P342 records the pending address confirmation and app retests. The [sanitized handoff record](workstreams/2026-12-10-store-address-handoff/README.md) excludes the street address and private Shopify response.
+Verified Echelon Fit US's configured Shopify address through an explicitly scoped read-only query and sent it directly to Jenn in the existing Shopify-access thread. No store settings were changed. P342 records the pending address confirmation and app retests. The [sanitized handoff record](workstreams/2026-12-10-store-address-handoff/README.md) excludes the street address and private Shopify response.
 
 Checked official HubSpot/Formspree documentation after the latest request to create actual sales Lead records by Market Segment. Sales Hub Professional supports Create record → Lead with a primary Contact association; Enterprise is not uniquely required. One Sales Professional seat can cover the sole administrator, but each Sales Workspace user needs their own Sales seat. Core-seat users can manage Leads through the CRM index with appropriate permissions. Fixed assignment differs from the per-recipient paid-seat rotation action. P341 remains In progress; no plan, seat, Lead, owner or workflow change was made. See the [sourced seat guidance](workstreams/2026-12-10-formspree-hubspot-routing/SEAT_REQUIREMENTS.md) and [copy-ready Breeze context](workstreams/2026-12-10-formspree-hubspot-routing/BREEZE_REPLY.md).
 
@@ -48,7 +30,7 @@ Checked official HubSpot/Formspree documentation after the latest request to cre
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
 
-At explicit user approval, deployed only the three reviewed Contact-page settings to existing live theme `142304510051` at 01:53:03 UTC. Fresh live baseline, guarded merge, one-file allowlist and `--nodelete` preserved unrelated theme content. Live readback matched the release exactly. Independent source review and live desktop/mobile acceptance passed, with 24 intercepted requests and zero real submissions. The development theme was not published. Sent the concise live-page follow-up directly to Lou and John, Gmail message `1a25da9522c8c078`. HubSpot Enterprise confirmation and actual backend receipt, notification and owner tests remain pending; no backend rule, subscription or loader was changed. See the [live release record](workstreams/2026-12-10-contact-page-follow-up/README.md). P341 remains In progress for the backend items.
+At explicit user approval, deployed only the three reviewed Contact-page settings to existing live theme `142304510051` at 01:53:03 UTC. Fresh live baseline, guarded merge, one-file allowlist and `--nodelete` preserved unrelated theme content. Live readback matched the release exactly. Independent source review and live desktop/mobile acceptance passed, with 24 intercepted requests and zero real submissions. The development theme was not published. Sent the concise live-page follow-up directly to Lou and John. HubSpot Enterprise confirmation and actual backend receipt, notification and owner tests remain pending; no backend rule, subscription or loader was changed. See the [live release record](workstreams/2026-12-10-contact-page-follow-up/README.md). P341 remains In progress for the backend items.
 
 ## December 9, 2026 local / December 10 UTC: Contact-page frontend fixes staged
 
@@ -60,7 +42,7 @@ Prepared the top commercial email, both Support error email branches and both re
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
 
-Corrected the earlier implication that a missing storefront HubSpot loader meant Primal submissions had no HubSpot route. Direct read-only My Browser inspection verified enabled native HubSpot contact actions on both Contact forms. Recovered Nico's August 31 workflow creation email and October 13 contact-owner routing explanation. Current HubSpot Account and Billing lists Starter Customer Platform; Workflows redirects to an upgrade lock. Gmail identifies an expired Sales Hub Professional trial, not a verified paid Enterprise cancellation. Workflow deletion and recovery eligibility require provider confirmation. No integration, owner, subscription or storefront change was made during that inspection. At subsequent user direction, an Enterprise confirmation request was sent directly to Lou and John. See the [routing logic and current access findings](workstreams/2026-12-10-formspree-hubspot-routing/README.md).
+Corrected the earlier implication that a missing storefront HubSpot loader meant Primal submissions had no HubSpot route. Direct read-only My Browser inspection verified enabled native HubSpot contact actions on both Contact forms. Recovered Nico's August 31 workflow creation email and October 13 contact-owner routing explanation. Current HubSpot Account and Billing lists Starter Customer Platform; Workflows redirects to an upgrade lock. Account history identifies an expired Sales Hub Professional trial, not a verified paid Enterprise cancellation. Workflow deletion and recovery eligibility require provider confirmation. No integration, owner, subscription or storefront change was made during that inspection. At subsequent user direction, an Enterprise confirmation request was sent directly to Lou and John. See the [routing logic and current access findings](workstreams/2026-12-10-formspree-hubspot-routing/README.md).
 
 ## December 9, 2026 local / December 10 UTC: checkout shipping tests and PXD2 variant follow-up
 
