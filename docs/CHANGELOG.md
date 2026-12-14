@@ -1,5 +1,11 @@
 # Changelog
 
+## December 14, 2026: visual approval draft prepared
+
+**Author:** Lead Dev
+
+Saved a visual approval email as an unsent Gmail draft for the two approvers, using cost callouts, a checkout breakdown, a current-seat review and a decision request. Full checkout approval remains pending. P341 remains In progress, and no purchase, seat, user, access, subscription, payment, workflow, CRM or store change was made. The historical previously-sent scope email remains separate and unchanged.
+
 ## December 14, 2026: one-seat scope and current-seat review prepared
 
 **Author:** Lead Dev

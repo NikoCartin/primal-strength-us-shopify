@@ -77,3 +77,9 @@ The [copy-ready Breeze explanation](BREEZE_REPLY.md) includes the new Lead requi
 A follow-up approval request was sent on December 14 for the public one-seat scope at the account-displayed USD90/month, with final charges to be confirmed before activation. No subscription purchase, activation or workflow change was made. The earlier pending-approval statement is historical and superseded.
 
 The private approval communication and detailed account materials are intentionally not linked from this public record. This supersedes the earlier unsent-communication checkpoint above.
+
+## Visual approval draft checkpoint, December 14 at 17:28 UTC
+
+A visual approval email was saved as an unsent Gmail draft for the two approvers. It uses cost callouts, a checkout breakdown, a review of the current seats and a decision request. Full checkout approval remains pending. P341 remains In progress, with no purchase, seat, user, access, subscription, payment, workflow, CRM or store change. The historical previously-sent scope email remains separate and unchanged.
+
+The draft status and private materials are intentionally not linked from this public record.
