@@ -61,3 +61,9 @@ The [copy-ready Breeze explanation](BREEZE_REPLY.md) includes the new Lead requi
 [9]: https://knowledge.hubspot.com/workflows/assign-and-rotate-record-owners-using-workflows "Native rotation's per-recipient paid-seat eligibility"
 [10]: https://legal.hubspot.com/hubspot-product-and-services-catalog "Core-seat pricing at the highest purchased subscription tier"
 [11]: https://developers.hubspot.com/docs/api/crm/owners "HubSpot owner IDs for assignment through integrations"
+
+## Approval request sent, December 14 at 16:36 UTC
+
+The user-confirmed follow-up was sent to Lou Lentine and John Santo in the existing Primal forms thread, message `1a275696436729ba`. It requests approval to add one Sales Hub Professional seat for Nico at the account-displayed USD90/month, explains the completed meeting with Dan and the intended field-mapping, fixed-owner and associated Lead workflow. It asks for the final account charges to be confirmed before activation. No personal GitHub links or mentions, attachments or additional recipients were included. Lou/John approval remains pending; no subscription purchase, activation or workflow change was made.
+
+[Sent approval request](https://mail.google.com/mail/?authuser=ncartinreyes%40echelonfit.com#all/1a275696436729ba). This supersedes the earlier unsent-communication checkpoint above.

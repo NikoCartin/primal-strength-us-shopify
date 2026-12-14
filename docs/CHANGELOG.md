@@ -6,7 +6,7 @@
 
 Nico reports the team met with Dan from HubSpot support, who confirmed one Professional seat can create the intended workflows. Matching HubSpot properties to the Primal and Echelon commercial-form fields will carry that information into the requested Leads. The seat-count concern is closed. P341 remains In progress for property mapping, approved fixed owners, associated Lead creation, tracking and acceptance tests. The prior four Primal Contact receipts remain verified; no new Echelon audit or live configuration change was performed.
 
-At Nico's direction, prepare a follow-up to Lou and John Santo requesting approval for one Professional seat at USD90/month. That communication is pending Gmail confirmation at this checkpoint. The account total and purchase approval remain separate; no subscription purchase or activation was authorized or performed. Personal GitHub is private reference only and will not be included in the email. See the [updated requirements](workstreams/2026-12-10-formspree-hubspot-routing/SEAT_REQUIREMENTS.md).
+At Nico's direction and Gmail confirmation, sent the follow-up to Lou and John Santo at 16:36 UTC requesting approval for one Professional seat at the account-displayed USD90/month, message `1a275696436729ba`. The email explains Dan's confirmation and the intended fixed-owner, associated Lead workflow. Final account charges and Lou/John approval remain pending; no subscription purchase or activation was performed. Personal GitHub links and mentions were excluded. See the [updated requirements](workstreams/2026-12-10-formspree-hubspot-routing/SEAT_REQUIREMENTS.md).
 
 ## December 10, 2026: controlled form receipt tests before HubSpot cost reply
 
