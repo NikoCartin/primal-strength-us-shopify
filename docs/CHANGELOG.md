@@ -1,5 +1,9 @@
 # Changelog
 
+## December 14, 2026: HubSpot purchase hold and sanitized approval checkpoint
+
+Saved and independently verified the existing rich-text Gmail draft revision for John and Lou only; it remains unsent. The recommendation is to hold purchase and obtain the lowest-cost HubSpot configuration that preserves required access, with clarification of existing Core repricing, Core-to-Sales substitution, minimum and seat-reduction timing, onboarding waiver, itemized proration, and renewal amount/date. Full roster and visual formatting remain private. No purchase, access, CRM or storefront change was made.
+
 ## December 14, 2026: visual approval draft prepared
 
 **Author:** Lead Dev

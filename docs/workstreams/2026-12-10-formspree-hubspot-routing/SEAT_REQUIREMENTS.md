@@ -83,3 +83,9 @@ The private approval communication and detailed account materials are intentiona
 A visual approval email was saved as an unsent Gmail draft for the two approvers. It uses cost callouts, a checkout breakdown, a review of the current seats and a decision request. Full checkout approval remains pending. P341 remains In progress, with no purchase, seat, user, access, subscription, payment, workflow, CRM or store change. The historical previously-sent scope email remains separate and unchanged.
 
 The draft status and private materials are intentionally not linked from this public record.
+
+## Purchase hold and lowest-cost configuration review, December 14, 2026
+
+The current recommendation is to hold the purchase and obtain an account-specific, lowest-cost HubSpot configuration that preserves the required access. Before any approval, clarify how the existing Core seats would be repriced, whether the current Core-to-Sales substitution is required, the minimum seat count and timing for any reduction, whether onboarding can be waived, and the itemized proration plus renewal amount and date. No purchase, access, seat, subscription, payment, workflow, CRM or storefront change was made.
+
+An existing rich-text Gmail draft revision was successfully saved and independently verified at 21:50 UTC for John and Lou only. It remains unsent. Its full roster and visual formatting remain private and are not reproduced here.
