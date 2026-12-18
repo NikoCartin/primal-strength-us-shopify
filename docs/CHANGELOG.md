@@ -1,5 +1,11 @@
 # Changelog
 
+## December 17, 2026: Canadian draft-order tax collection diagnosis
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+Read-only Primal Strength US inspection confirmed Canada is Not collecting, with no Canadian collection region or overrides configured. A matching saved draft has an Ontario address, taxes enabled on the draft and physical product, and a customer set to Collect tax. ShipDuo freight is present, but Estimated tax remains Not calculated. The tax popover provides automatic calculation and a Charge taxes switch, not an arbitrary amount field. Its timeline records an invoice already sent before inspection. No tax rate was guessed and no product, customer, draft, invoice, payment, shipping, tax, market or store setting changed. Finance must confirm registrations and import-tax responsibility before authorized collection setup and same-draft recalculation. P99 retains its history and In progress status. See the [sanitized investigation record](workstreams/2026-12-17-primal-canada-draft-order-tax/README.md).
+
 ## December 14, 2026: HubSpot purchase hold and sanitized configuration checkpoint
 
 The confirmed follow-up was sent to the HubSpot support contact only. The request is to hold purchase and obtain the lowest-cost itemized configuration that preserves existing access, including account-wide Core repricing, possible Core-to-Sales substitution, minimum seat count and reduction timing, workflow publishing and Core recipient Lead/Contact permissions, onboarding waiver or mandatory scope, itemized proration due now, exact existing commitment and renewal amount/date, discounts, and decision deadlines. No broader upgrade was approved, and no purchase, subscription, seat, access, payment, workflow, CRM or storefront change was made.
