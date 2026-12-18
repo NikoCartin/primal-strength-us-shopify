@@ -66,6 +66,14 @@ The Tax registrations tab offers View registration status and Purchase registrat
 
 The full email thread was reread following the next monitored reply. It includes a subsequent user-sent request for full administrator access to Avalara and confirmation of the selling entity, Canadian registrations, freight treatment, fulfillment/import responsibility and existing-invoice handling. The business decision-maker then directly asked the Finance contact to grant access. This is an access-grant request, not confirmation that an invitation was sent, accepted or effective. No Finance response or registration/invoice guidance appears in the thread at this checkpoint. The monitor only read and summarized the reply; it did not send email or make store, credential or tax changes. P99 remains In progress pending actual access and verification.
 
+### Accounting reply: owner confirmed; registrations and seller still unresolved
+
+The next full-thread read confirmed Accounting accepted ownership and copied the Controller to validate registrations before activation. Accounting describes Echelon Canada's Canadian market as CAD, tax-exclusive pricing with tax added at checkout, and taxable product plus freight. For the Ontario draft, its stated treatment is 13% HST on both product and ShipDuo freight. This is Accounting's reference guidance, not a completed Primal setup or approval to change the draft's currency.
+
+Accounting supplied registration values on file for the reference store, but flagged Manitoba and Quebec as possible placeholders and requested Controller confirmation of valid registrations or whether registration exists at all. Exact values remain private. It also said a different Primal selling entity would need its own registrations. The email refers to Echelon Fitness Canada, Inc., while the earlier Avalara app displayed Echelon Fitness Multimedia, LLC; the correct seller and company mapping must be reconciled, not assumed equivalent.
+
+Accounting referred fulfillment origin and duties to Logistics. Actual Avalara access grant, Controller registration confirmation, fulfillment/import responsibility and handling of the already-sent invoice remain unanswered. Its provincial chart lists Nova Scotia at 15%; CRA confirms Nova Scotia's total HST decreased to 14% effective April 1, 2025, so that chart must not be copied blindly. [6] No email, registration, credential, currency, tax-setting, draft, invoice or payment change was made by this monitoring run. P99 remains In progress.
+
 ## Change boundary and task history
 
 The original inspection changed documentation only; the subsequent authorized follow-up and Echelon Canada Avalara data-access update were completed as recorded above. The permission update is the sole Shopify configuration change in this investigation. No product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or tax provider was changed. Memberships, cart and financing functionality were left untouched.
@@ -79,3 +87,4 @@ This is a follow-up to the existing Primal tax-reconciliation task, not closure 
 [3]: https://www.avalara.com/us/en/products/integrations/shopify.html "Avalara: Shopify tax compliance and multiple storefronts"
 [4]: https://www.avalara.com/us/en/blog/managing-taxes-multiple-shopify-stores.html "Avalara: Managing taxes across multiple Shopify stores"
 [5]: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/2-4/branches-divisions.html "CRA: GST/HST registration for branches and divisions"
+[6]: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4022/general-information-gst-hst-registrants.html "CRA: General Information for GST/HST Registrants, Nova Scotia HST rate change"

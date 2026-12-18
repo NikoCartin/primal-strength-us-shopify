@@ -12,6 +12,8 @@ At the user's next request, switched to My Browser and completed that exact acce
 
 The next monitored reply was read with its full thread. After a subsequent user-sent administrator-access request, the business decision-maker asked Finance to grant Avalara access. No invitation, effective permission grant, Finance reply or Canadian registration/invoice guidance was confirmed. The monitor summarized only, with no email or store changes. P99 retains history and In progress status.
 
+Accounting's subsequent reply accepted ownership, copied the Controller for registration validation, and described Ontario treatment as 13% HST on product and ShipDuo freight. Manitoba/Quebec registration values were flagged as possible placeholders; correct seller eligibility and the difference between the email's Canadian entity and Avalara's displayed company remain unresolved. Logistics must confirm origin/duties; actual Avalara access and existing-invoice treatment remain unanswered. The email's Nova Scotia 15% chart conflicts with CRA's 14% effective April 1, 2025, so the reference must not be copied blindly. No monitor-sent email, currency, tax, registration, credential or financial-record change occurred. P99 remains In progress; private registration values were excluded.
+
 ## December 17, 2026: Canadian draft-order tax collection diagnosis
 
 **Author:** Nicolas Cartin Reyes, Lead Dev
