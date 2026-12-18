@@ -48,6 +48,10 @@ Opening Echelon Canada's existing Avalara app displayed a data-access update con
 
 An Avalara activation would be an all-countries provider change, not a Canada-only checkbox. Before activation, confirm the current account and correct AvaTax company, applicable Canadian registration coverage, and any contractual requirement. Validate both the existing US tax behavior and the Canadian draft calculation after authorized configuration. Do not resend an invoice or collect additional payment during validation. The user and Accounting still need to resolve the existing invoice treatment.
 
+### Access update authorized, Shopify verification pending
+
+The user subsequently explicitly approved the Echelon Canada Avalara data-access update. At the resumed attempt, Shopify stopped at a connection-verification challenge before the access-update control was available. The visible human-verification checkbox was attempted, but the page returned to verification rather than showing the consent screen. No Update button was clicked and successful application of the permission update has not been verified. The approval remains valid for this exact access update; browser verification is the immediate blocker, not a new request for business approval. Account/company inspection remains unfinished. No Primal activation, charge, email, tax-setting change or financial-record change occurred during this attempt.
+
 ## Change boundary and task history
 
 The original inspection changed documentation only; the subsequent authorized follow-up was sent as recorded above. No Shopify product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or store setting was changed. Echelon data, memberships, cart and financing functionality were left untouched.
