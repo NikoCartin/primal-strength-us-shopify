@@ -12,6 +12,16 @@ The linked customer profile says Collect tax. The exact product is physical and 
 
 The draft's existing timeline records that an invoice was sent before this inspection. This investigation did not resend it, accept payment or alter the financial record. Customer identity, street address, contact details, draft identifiers, financial amounts and private Shopify screenshots are intentionally excluded from this repository.
 
+## Gmail confirms an unresolved Canadian setup item
+
+The complete Canadian requirements and Primal sales-tax threads were reviewed on December 17. On October 8, the business direction was to use the existing Primal store for Canada and charge the proper tax, rather than require a separate Canadian store. The same correspondence said the Canadian tax issue needed resolution before accepting Canadian orders.
+
+On October 9, Logistics described the normal Canadian fulfillment model as a Mississauga, Ontario warehouse with fixed shipping rates. Its reply referred Canadian tax registration and rates to Accounting. A same-day follow-up specifically requested the Accounting contact, Canadian registration details, province-specific taxes and confirmation of Shopify collection. The requirements thread contains no subsequent Accounting answer or completed Canadian setup confirmation. The historical warehouse model needs confirmation for the current draft; it is not evidence of its actual fulfillment origin.
+
+The October 28 and 29 Finance instructions concerned United States collection and US registration IDs. They do not provide a Canadian GST/HST registration. The November 6 completion email expressly reported the live US checkout correction and left a Quebec draft and registration-related work unresolved. The acknowledgment that taxes appeared fixed followed that US-specific completion message, not a Canadian checkout acceptance test.
+
+This is a previously raised setup dependency, not a new request for Randy to calculate tax manually. Shopify can calculate the applicable Canadian tax automatically after the confirmed registrations and collection regions are configured. Product and draft tax switches alone do not enable Canadian collection. [1] [2] No confirmed Canadian registration or completed Canadian tax setup was found in the reviewed correspondence. Exact Gmail message links and full private source messages remain outside this public repository.
+
 ## Required Finance decision
 
 Finance must confirm the selling entity's applicable Canadian GST/HST and provincial registrations, the fulfillment origin and who is responsible for import taxes or duties under the shipping terms. The current absence of Shopify collection setup does not establish that the sale is exempt or determine whether Primal must collect tax.
