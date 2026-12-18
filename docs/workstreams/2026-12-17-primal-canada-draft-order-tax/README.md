@@ -30,9 +30,17 @@ If Finance confirms seller collection is required and the applicable registratio
 
 The USD invoice currency does not resolve the Canadian collection question. No Canadian tax rate was guessed, no tax registration was submitted and no custom tax item or charge was created. If Finance determines import taxes will be collected separately, the appropriate customer communication needs confirmation rather than a fabricated sales-tax line.
 
+## Current Accounting owner requested
+
+After the user authorized activation, the Canadian collection dialog was inspected without saving a collection region. Registration and collection confirmation remained outstanding. The user then authorized a follow-up to Customer Care and the business decision-makers, asking who currently handles Canadian registrations and tax guidance.
+
+The follow-up was sent on December 17, copying the decision-makers and the existing active Finance contact. It explained the verified configuration blocker and October history, requested the current Accounting owner, selling entity and GST/HST or pending-application details, provincial collection requirements, freight treatment and current fulfillment origin. It also asked how to handle the invoice already issued before any revised invoice or additional collection. The initially proposed recipient list was corrected at user direction before sending; the earlier send proposal was not sent.
+
+Exact recipients, the sent Gmail link and email content are retained privately. The email contains no personal GitHub references or attachments. Canadian collection remains unactivated pending the current Accounting owner's confirmation, and the existing tax-reconciliation task remains In progress.
+
 ## Change boundary and task history
 
-This work changed documentation only. No Shopify product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or store setting was changed. No email was sent. Echelon data, memberships, cart and financing functionality were left untouched.
+The original inspection changed documentation only; the subsequent authorized follow-up was sent as recorded above. No Shopify product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or store setting was changed. Echelon data, memberships, cart and financing functionality were left untouched.
 
 This is a follow-up to the existing Primal tax-reconciliation task, not closure of its historical registration, draft-review or included-tax reconciliation items. [Tracker P99](https://docs.google.com/spreadsheets/d/1G6y-j6zifFepKyy4PQ7irN9DoKcS_Nxto9_xKoEAyPU/edit#gid=493767023&range=A130:J130) retains its existing history and In progress status.
 
