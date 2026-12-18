@@ -8,6 +8,8 @@ The business reply identified the active Finance contact and requested alignment
 
 The user subsequently approved the exact Echelon Canada Avalara access update. The resumed browser attempt was blocked by Shopify's connection verification before the Update button became available; attempting the visible human-verification checkbox returned to verification. No permission-update completion is claimed. Existing approval remains valid, company/account inspection remains unfinished, and no Primal activation, charges, email or tax/financial changes occurred. Browser verification is the immediate blocker.
 
+At the user's next request, switched to My Browser and completed that exact access update. The existing app now exposes Echelon Fitness Multimedia, LLC, company code DEFAULT, in Production with status Active. It also reports an AvaTax credential problem and a historical incomplete-address warning; no failures or outage were independently verified, warnings were not marked resolved, and no credential/environment change was made. View registration status opens a separate Avalara login, so registration coverage and correct Primal company eligibility remain unverified. No new account, subscription, registration purchase, Primal activation, support submission, email or financial-record change occurred. The permission update is the only Shopify configuration change. P99 remains In progress.
+
 ## December 17, 2026: Canadian draft-order tax collection diagnosis
 
 **Author:** Nicolas Cartin Reyes, Lead Dev

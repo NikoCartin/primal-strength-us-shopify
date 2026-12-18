@@ -48,13 +48,23 @@ Opening Echelon Canada's existing Avalara app displayed a data-access update con
 
 An Avalara activation would be an all-countries provider change, not a Canada-only checkbox. Before activation, confirm the current account and correct AvaTax company, applicable Canadian registration coverage, and any contractual requirement. Validate both the existing US tax behavior and the Canadian draft calculation after authorized configuration. Do not resend an invoice or collect additional payment during validation. The user and Accounting still need to resolve the existing invoice treatment.
 
-### Access update authorized, Shopify verification pending
+### Earlier sandbox attempt blocked by Shopify verification
 
 The user subsequently explicitly approved the Echelon Canada Avalara data-access update. At the resumed attempt, Shopify stopped at a connection-verification challenge before the access-update control was available. The visible human-verification checkbox was attempted, but the page returned to verification rather than showing the consent screen. No Update button was clicked and successful application of the permission update has not been verified. The approval remains valid for this exact access update; browser verification is the immediate blocker, not a new request for business approval. Account/company inspection remains unfinished. No Primal activation, charge, email, tax-setting change or financial-record change occurred during this attempt.
 
+### Access update completed in My Browser; existing company identified
+
+At the user's explicit request, browser routing switched to My Browser. The Shopify consent screen matched the already-approved scope. Update was clicked once, and Shopify returned to the existing Avalara app with its account details accessible. This completed the authorized data-access update without a new account, subscription or provider activation.
+
+The existing mapping displays company **Echelon Fitness Multimedia, LLC**, company code **DEFAULT**, **Production**, status **Active**. The account identifier and private source evidence are retained outside this repository. This verifies the reference storefront's mapping, not that Primal's legal seller can automatically use that same company.
+
+Despite the Active label, the app displays **Problem with your AvaTax credential** and instructs re-onboarding through Edit connection details. It also displays a historical incomplete-address transaction warning. These are app-reported warnings, not independently verified failed orders, a confirmed live outage, or evidence of when the credential problem began. Neither warning was dismissed or marked resolved; connection details and environment were not changed.
+
+The Tax registrations tab offers View registration status and Purchase registrations. Only the status-view action was used; it opened the separate Avalara account sign-in. No logged-in registration list was available. Existing-account login and credential validation remain the next prerequisites to verifying coverage and deciding how Primal should connect. No credentials were guessed or reset, no registrations purchased, no support case or email sent, and no Primal app, tax, draft, invoice or payment change occurred.
+
 ## Change boundary and task history
 
-The original inspection changed documentation only; the subsequent authorized follow-up was sent as recorded above. No Shopify product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or store setting was changed. Echelon data, memberships, cart and financing functionality were left untouched.
+The original inspection changed documentation only; the subsequent authorized follow-up and Echelon Canada Avalara data-access update were completed as recorded above. The permission update is the sole Shopify configuration change in this investigation. No product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or tax provider was changed. Memberships, cart and financing functionality were left untouched.
 
 This is a follow-up to the existing Primal tax-reconciliation task, not closure of its historical registration, draft-review or included-tax reconciliation items. [Tracker P99](https://docs.google.com/spreadsheets/d/1G6y-j6zifFepKyy4PQ7irN9DoKcS_Nxto9_xKoEAyPU/edit#gid=493767023&range=A130:J130) retains its existing history and In progress status.
 
