@@ -62,6 +62,10 @@ Despite the Active label, the app displays **Problem with your AvaTax credential
 
 The Tax registrations tab offers View registration status and Purchase registrations. Only the status-view action was used; it opened the separate Avalara account sign-in. No logged-in registration list was available. Existing-account login and credential validation remain the next prerequisites to verifying coverage and deciding how Primal should connect. No credentials were guessed or reset, no registrations purchased, no support case or email sent, and no Primal app, tax, draft, invoice or payment change occurred.
 
+### Monitored reply: administrator access requested from Finance
+
+The full email thread was reread following the next monitored reply. It includes a subsequent user-sent request for full administrator access to Avalara and confirmation of the selling entity, Canadian registrations, freight treatment, fulfillment/import responsibility and existing-invoice handling. The business decision-maker then directly asked the Finance contact to grant access. This is an access-grant request, not confirmation that an invitation was sent, accepted or effective. No Finance response or registration/invoice guidance appears in the thread at this checkpoint. The monitor only read and summarized the reply; it did not send email or make store, credential or tax changes. P99 remains In progress pending actual access and verification.
+
 ## Change boundary and task history
 
 The original inspection changed documentation only; the subsequent authorized follow-up and Echelon Canada Avalara data-access update were completed as recorded above. The permission update is the sole Shopify configuration change in this investigation. No product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or tax provider was changed. Memberships, cart and financing functionality were left untouched.
