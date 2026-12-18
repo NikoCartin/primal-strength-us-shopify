@@ -1,5 +1,11 @@
 # Changelog
 
+## December 18, 2026: Echelon Canada Avalara reference for Primal
+
+**Author:** Nicolas Cartin Reyes, Lead Dev
+
+The business reply identified the active Finance contact and requested alignment with Echelon. Read-only inspection confirmed Echelon Canada uses Avalara Tax Compliance for all countries and regions, with native Shopify tax regions labeled Backup only. Avalara supports centralized multiple-storefront and company management, so the proposed path is reusing the existing account with the correct company mapping rather than creating a new account or copying backup rates. Opening the existing Echelon app required an access-update consent before its account/company details were visible; no update was approved. Primal's installed-app search returned no Avalara results. No app, tax provider, registration, order, invoice, payment or subscription was changed. Existing company access, registration coverage and contract entitlement remain to be confirmed. Any authorized provider switch must preserve and revalidate US calculations as well as Canadian tax. P99 remains In progress. See the [updated tax record](workstreams/2026-12-17-primal-canada-draft-order-tax/README.md).
+
 ## December 17, 2026: Canadian draft-order tax collection diagnosis
 
 **Author:** Nicolas Cartin Reyes, Lead Dev

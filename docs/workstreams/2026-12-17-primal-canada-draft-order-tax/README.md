@@ -38,6 +38,16 @@ The follow-up was sent on December 17, copying the decision-makers and the exist
 
 Exact recipients, the sent Gmail link and email content are retained privately. The email contains no personal GitHub references or attachments. Canadian collection remains unactivated pending the current Accounting owner's confirmation, and the existing tax-reconciliation task remains In progress.
 
+## December 18: existing Avalara account is the proposed path
+
+The business reply identified the active Finance contact and requested alignment with Echelon. At the user's request, Echelon Canada was inspected read-only. Its active tax provider is Avalara Tax Compliance, used for all countries and regions except temporary unavailability. Its native Shopify tax-region list is marked Backup only. Those backup entries are not a verified record of the company's live Avalara registrations.
+
+Avalara's official Shopify documentation supports managing multiple storefronts and companies under a centralized solution. The proposed path is therefore to connect Primal to the existing Avalara account, with the correct company selected, rather than create a new independent account or copy native backup rates. Existing account access, company mapping and contract entitlement have not yet been verified. The GST/HST registration belongs to the legal entity, so sharing the provider account alone does not establish that a different seller can use the same registration. [3] [4] [5]
+
+Opening Echelon Canada's existing Avalara app displayed a data-access update consent screen before exposing the account and company configuration. That update was not approved and the working connection was left unchanged. Primal's installed-app search for Avalara returned no results. No app was installed, no new charges accepted and no tax provider switched during this comparison.
+
+An Avalara activation would be an all-countries provider change, not a Canada-only checkbox. Before activation, confirm the current account and correct AvaTax company, applicable Canadian registration coverage, and any contractual requirement. Validate both the existing US tax behavior and the Canadian draft calculation after authorized configuration. Do not resend an invoice or collect additional payment during validation. The user and Accounting still need to resolve the existing invoice treatment.
+
 ## Change boundary and task history
 
 The original inspection changed documentation only; the subsequent authorized follow-up was sent as recorded above. No Shopify product, customer, draft, order, invoice, payment, inventory, fulfillment, shipping rate, market, tax registration or store setting was changed. Echelon data, memberships, cart and financing functionality were left untouched.
@@ -48,3 +58,6 @@ This is a follow-up to the existing Primal tax-reconciliation task, not closure 
 
 [1]: https://help.shopify.com/en/manual/fulfillment/managing-orders/create-orders/create-draft "Shopify: Creating draft orders"
 [2]: https://help.shopify.com/en/manual/taxes/canada/canada-tax-setup "Shopify: Setting up Canadian taxes"
+[3]: https://www.avalara.com/us/en/products/integrations/shopify.html "Avalara: Shopify tax compliance and multiple storefronts"
+[4]: https://www.avalara.com/us/en/blog/managing-taxes-multiple-shopify-stores.html "Avalara: Managing taxes across multiple Shopify stores"
+[5]: https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/2-4/branches-divisions.html "CRA: GST/HST registration for branches and divisions"
